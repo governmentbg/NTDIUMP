@@ -1,0 +1,26 @@
+{
+  "name": "nap-playwright-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "setup": "npm install && npm run install:browsers",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:log": "playwright test > test-output.log 2>&1",
+    "report": "playwright show-report",
+    "codegen": "node -r dotenv/config -e \"require('child_process').spawn('npx',['playwright','codegen',process.env.BASE_URL+'imap'],{stdio:'inherit',shell:true})\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "dotenv": "^17.4.2"
+  }
+}

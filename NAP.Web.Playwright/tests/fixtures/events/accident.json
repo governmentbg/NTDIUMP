@@ -1,0 +1,149 @@
+{
+  "vmsMessage": {
+    "date": 1759846935000,
+    "message": "SLOW DOWN CONGESTION AHEAD",
+    "picture": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABH..."
+  },
+  "measurementSite": {
+    "measurementTime": 1759846935000,
+    "measurement": {
+      "trafficFlow": {
+        "unit": "vehicles/hour",
+        "vehicleFlowRate": 1200
+      },
+      "trafficSpeed": {
+        "unit": "km/h",
+        "averageVehicleSpeed": 85
+      },
+      "weather": {
+        "airTemperature": 12.5,
+        "temperatureUnit": "celsius",
+        "precipitation": {
+          "intensity": 5,
+          "type": "rain",
+          "unit": "mm/h"
+        }
+      }
+    },
+    "measurementString": null
+  },
+  "statusUpdate": {
+    "facilityReference": {
+      "facilityId": "BG_REST_A1_001",
+      "facilityVersion": "1"
+    },
+    "facilityReferenceString": null,
+    "statusTime": null,
+    "facilityStatus": "operational",
+    "equipment": [
+      {
+        "equipmentId": "REST_A1_001_PARKING",
+        "equipmentType": "parking",
+        "status": "operational",
+        "capacity": 30,
+        "availableSpaces": 18
+      }
+    ],
+    "equipmentString": null,
+    "maintenanceInfo": {
+      "activeFaults": 0,
+      "lastInspection": "2025-10-15 08:00:00 +0000 UTC",
+      "nextScheduledMaintenance": "2025-10-23 08:00:00 +0000 UTC"
+    },
+    "maintenanceInfoString": null
+  },
+  "trafficRegulation": {
+    "status": "active",
+    "issuingAuthority": "Road Police",
+    "description": "Temporary speed limit of 60 km/h due to roadworks.",
+    "regulationType": "speedLimit",
+    "speedLimitValue": 60,
+    "startTime": 1760616000000,
+    "endTime": 1760702400000,
+    "validityStatus": "Активно",
+    "accessRestrictionType": "none",
+    "roadName": "A1 Highway",
+    "vehicleCategories": [
+      "N2",
+      "N3"
+    ],
+    "vehicleCategoriesString": null
+  },
+  "situationPublication": {
+    "recordType": "Произшествие",
+    "recordSubtype": "сблъсък",
+    "probability": "1.0",
+    "probabilityOfOccurrence": "Сигурно",
+    "severity": "moderate",
+    "overallSeverity": "moderate",
+    "impact": "Slight",
+    "creationTime": 1760616000000,
+    "validity": {
+      "status": "Определено чрез валидност (времеви параметър)",
+      "startTime": 1760616000000,
+      "endTime": 1760702400000
+    },
+    "validityString": null,
+    "comments": [
+      {
+        "type": "locationDescriptor",
+        "value": "Околовръстен път, км 8"
+      },
+      {
+        "type": "description",
+        "value": "Произшествие — сблъсък между две коли"
+      }
+    ],
+    "commentsString": null,
+    "roadworksDuration": null,
+    "roadworksScale": null,
+    "underTraffic": 1,
+    "urgentRoadworks": 0,
+    "workType": [
+      "resurfacing",
+      "roadMarking"
+    ],
+    "workTypeString": null,
+    "constructionWorkType": [],
+    "constructionWorkTypeString": null,
+    "roadMaintenanceType": [
+      "cleaning",
+      "pavementMaintenance"
+    ],
+    "roadMaintenanceTypeString": null,
+    "managementType": "trafficManagement",
+    "complianceOption": "compliance",
+    "reroutingManagementType": "noRerouting",
+    "generalNetworkManagementType": "noNetworkManagement",
+    "speedManagementType": "speedLimitApplied",
+    "vehicleTypes": [
+      "Лек автомобил",
+      "hgv"
+    ],
+    "vehicleTypesString": null,
+    "vehicleObstructionType": "none",
+    "mobilityType": "generalPublic",
+    "accidentType": "collision",
+    "accidentCause": "driverBehaviour",
+    "numberOfVehiclesInvolved": 2,
+    "abnormalTrafficType": "none",
+    "queueLength": 0,
+    "queueLengthUnit": "km",
+    "obstructionType": "none",
+    "generalObstructionType": "none",
+    "environmentalObstructionType": "none",
+    "infrastructureDamageType": "none",
+    "publicEventType": "none",
+    "roadsideServiceDisruptionType": "none",
+    "operatorActionType": "none",
+    "generalInstructionToRoadUsers": "none",
+    "instructionPriority": "none",
+    "source": "Traffic Control Center",
+    "sourceType": "trafficManagement"
+  },
+  "hasVmsMessage": false,
+  "hasMeasurementSite": false,
+  "hasStatusUpdate": false,
+  "hasTrafficRegulation": false,
+  "hasSituationPublication": true
+}

@@ -1,0 +1,10 @@
+<svg width="25" height="25" viewBox="0 0 25 25" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <!-- Outer rounded square (4px radius) -->
+      <rect x="1" y="1" width="23" height="23" rx="4" ry="4" stroke="#5C5B52" stroke-width="2"/>
+
+      <!-- Tag shape (slightly larger) -->
+      <path d="M6.5 13.2 L13.4 6.3 H19.2 V12.1 L12.3 19 L6.5 13.2 Z" stroke="#5C5B52" stroke-width="2" stroke-linejoin="round"/>
+
+      <!-- Tag hole -->
+      <circle cx="17" cy="8.5" r="1.6" stroke="#5C5B52" stroke-width="2"/>
+    </svg>

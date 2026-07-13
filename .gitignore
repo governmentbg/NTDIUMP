@@ -1,0 +1,36 @@
+# AI / editor tooling
+.claude/
+.cursor/
+_plans/
+
+# Dependencies and build output
+**/node_modules/
+**/.next/
+**/bin/
+**/obj/
+**/build/
+**/dist/
+**/coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Certificates, keys, geodatabase connections
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.sde
+
+# Backup files
+*.backup
+
+# Browser auth / session storage state
+login.json
+**/login.json
+storageState*.json
+**/.auth/

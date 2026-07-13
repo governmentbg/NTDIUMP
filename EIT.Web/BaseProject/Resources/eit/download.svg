@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 512 512" fill="#0b5cab" aria-label="Download">
+      <!-- Tray -->
+      <path d="M448 352v96H64v-96H0v128c0 17.7 14.3 32 32 32h448c17.7 0 32-14.3 32-32V352h-64z"/>
+      <!-- Arrow down -->
+      <path d="M272 48h-32v272l-96-96-48 48 160 160 160-160-48-48-96 96V48z"/>
+    </svg>

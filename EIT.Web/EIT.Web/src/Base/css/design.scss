@@ -1,0 +1,2310 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&display=swap');
+
+$primary-contrast-text: #FFFFFF;
+$font-family: 'Raleway', sans-serif;
+$h3-font-size: 3rem;
+$eit-primaty-400: #6190D2;
+$eit-primary-200: #98BEF9;
+$eit-tertiary-700: #5C5B52;
+$eit-tertiary-500: #99978E;
+$eit-secondary-light: #D9D9D9;
+$eit-primary-dark: #06467C;
+$eit-primaty-light: #CCD7E8;
+$primary-main: #015B94;
+$primary-main-disabled: #015b9333;
+$font-weight-semibold: 600;
+$font-weight-medium: 500;
+$font-weight-regualar: 400;
+$border-radius: 4px;
+$text-primary: #000000DE;
+$green-color: #2E7D32;
+$red-color: #D32F2F;
+$warning-color: #EF6C00;
+$font-size-text: 14px;
+$font-size-text-small: 12px;
+
+.info-card {
+    width: 280px;
+    height: 300px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.info-card-small {
+    width: 280px;
+    height: 210px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.info-card-pointer {
+    cursor: pointer;
+}
+
+.info-card .card-media, .info-card-small .card-media {
+    width: 280px;
+    height: 116px;
+    opacity: 1;
+    padding: 0;
+    background-color: $eit-primary-dark;
+    display: flex;
+    align-items: center;
+}
+
+.card-media .card-img-half {
+    width: 140px;
+    height: 116px;
+    opacity: 1;
+    object-fit: cover;
+}
+
+.card-media .card-img-full{
+    width: 280px;
+    height: 116px;
+    opacity: 1;
+    object-fit: cover;
+}
+
+.card-media .text-h3 {
+    font-family: $font-family;
+    font-style: normal;
+    font-size: $h3-font-size;
+    line-height: 117%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: $primary-contrast-text;
+    width: 140px;
+}
+
+.info-card .card-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 280px;
+    height: 184px;
+    justify-content: center;
+    opacity: 1;
+    padding: 0px 16px !important;
+    background-color: $primary-main;
+    gap: 8px; 
+}
+.info-card-small .card-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 280px;
+    height: 94px;
+    justify-content: center;
+    opacity: 1;
+    padding: 0px 16px !important;
+    background-color: $primary-main;
+    gap: 8px;
+    
+}
+
+.card-content .content-header {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    color: $primary-contrast-text;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+}
+
+.card-content .content-subheader {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    color: $primary-contrast-text;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+}
+
+.organizations-card {
+    width: 280px;
+    height: 300px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.organizations-card .card-media {
+    width: 280px;
+    height: 116px;
+    opacity: 1;
+    padding: 0;
+    background-color: $primary-main;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+ .card-media .organizations-title {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: 2.125rem;
+    line-height: 124%;
+    letter-spacing: 0.25px;
+    text-align: center;
+    vertical-align: bottom;
+    color: $primary-contrast-text
+}
+
+ .card-media .organizations-subtitle {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text
+}
+
+.organizations-card .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    padding: 0px 16px !important;
+}
+ .card-content .organizations-content {
+    width: 280px;
+    height: 92px;
+    opacity: 1;
+    background-color: $eit-primary-dark;
+    display: flex;
+}
+ .card-content .organizations-content.dark {
+    background-color: $eit-primary-dark;
+}
+ .card-content .organizations-content.light {
+    background-color: $eit-primaty-light;
+}
+.organizations-content-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 280px;
+}
+
+.organizations-content-item .organizations-content-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 50%;
+}
+.organizations-content-item .organizations-content-subtitle {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 50%;
+}
+.organizations-content.light .organizations-content-title, .organizations-content.light .organizations-content-subtitle {
+    color: $eit-primary-dark
+}
+.infrastructure-card {
+    width: 280px;
+    height: 436px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.infrastructure-card .card-media {
+    width: 280px;
+    height: 50px;
+    opacity: 1;
+    padding: 0;
+    background-color: $primary-main;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+ .card-media .infrastructure-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text
+}
+
+.infrastructure-card .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    padding: 0px 16px !important;
+}
+ .card-content .infrastructure-content {
+    width: 280px;
+    height: 96px;
+    opacity: 1;
+    background-color: $eit-primary-dark;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+ .card-content .infrastructure-content.dark {
+    background-color: $eit-primary-dark;
+}
+ .card-content .infrastructure-content.light {
+    background-color: $eit-primaty-light;
+}
+
+.infrastructure-content .infrastructure-content-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 100%;
+}
+
+.infrastructure-content .infrastructure-content-subtitle {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 90%;
+}
+.infrastructure-content.light .infrastructure-content-subtitle, .infrastructure-content.light .infrastructure-content-title {
+    color: $eit-primary-dark
+}
+.services-card {
+    width: 280px;
+    height: 436px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.services-card .card-media {
+    width: 280px;
+    height: 50px;
+    opacity: 1;
+    padding: 0;
+    background-color: $primary-main;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+ .card-media .services-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text
+}
+.services-card .card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    padding: 0px 16px !important;
+}
+ .card-content .services-content {
+    width: 280px;
+    height: 140px;
+    opacity: 1;
+    background-color: $eit-primary-dark;
+    display: flex;
+}
+.card-content .services-content-last {
+    width: 280px;
+    height: 106px;
+    opacity: 1;
+    display: flex;
+    background-color: $eit-primaty-light;
+}
+ .card-content .services-content.dark {
+    background-color: $eit-primary-dark;
+}
+ .card-content .services-content.light {
+    background-color: $eit-primaty-light;
+
+}
+.services-content-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 280px;
+}
+.services-content-item .services-content-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 100%;
+}
+
+.services-content-item .services-content-subtitle {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: center;
+    color: $primary-contrast-text;
+    width: 75%;
+}
+.services-content.light .services-content-title, .services-content.light .services-content-subtitle {
+    color: $eit-primary-dark
+}
+.services-content-item .services-content-title-last {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    text-align: center;
+    color: $eit-primary-dark;
+    width: 100%;
+}
+.services-content-item .services-content-subtitle-last {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: center;
+    color: $eit-primary-dark;
+    width: 60%;
+}
+.services-content-item .services-content-subtitle-last.link {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.contacts-card {
+    width: 280px;
+    height: 300px;
+    opacity: 1;
+    border-radius: $border-radius;
+    background-color: $primary-main;
+}
+
+.contacts-card .card-media {
+    width: 280px;
+    height: 50px;
+    opacity: 1;
+    padding: 0;
+    background-color: $primary-main;
+    display: flex;
+    justify-content: center;
+    padding: 0px 16px !important;
+    flex-direction: column;
+}
+ .card-media .contacts-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+    color: $primary-contrast-text
+}
+.contacts-card .card-content {
+    display: flex;
+    flex-direction: column;
+    flex-direction: column;
+    opacity: 1;
+    padding: 16px !important;
+    gap: 8px;
+    width: 280px;
+    height: 255px;
+    background-color: $eit-primaty-light;
+}
+.card-content .contacts-content-title {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    color: $eit-primary-dark;
+    width: 90%;
+}
+
+
+.news-header {
+    width: 340px;
+    max-width: 308px;
+    height: 47px;
+    opacity: 1;
+    padding-right: 16px;
+    padding-left: 16px;
+    background-color: $eit-secondary-light;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius: $border-radius $border-radius 0px 0px;
+    margin-left: -16px;
+    margin-right: 16px;
+}
+.news-header .news-header-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    line-height: 133%;
+    letter-spacing: 0px;
+    color: $eit-tertiary-700;
+    line-height: 133%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.news-item {
+    width: 340px;
+    max-width: 308px;
+    opacity: 1;
+    padding: 16px !important;
+    background-color: $eit-tertiary-500 !important;
+    flex-direction: column;
+    display: flex;
+    margin-bottom: 16px;
+}
+
+
+.news-item .news-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 340px;
+    opacity: 1;
+    padding: 0px !important;
+    background-color: $eit-tertiary-500 !important;
+    gap: 8px; 
+}
+
+.news-content .news-title {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    color: $primary-contrast-text;
+    font-size: 1.25rem;
+    line-height: 130%;
+    letter-spacing: 0.15px;
+}
+
+.news-content .news-subtitle, .news-content span, .news-content p {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: start;
+    color: $primary-contrast-text !important;
+    background-color: transparent !important;
+}
+
+.news-content a {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: start;
+    color: $primary-contrast-text !important;
+    text-decoration: underline;
+    background-color: transparent !important;
+}
+.news-content div {
+    padding: 0px !important;
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    text-align: start;
+    color: $primary-contrast-text !important;
+    background-color: transparent !important;
+}
+
+.news-content img {
+    max-width: 300px;
+    height: auto;
+    width: 300px;
+    overflow: hidden;
+}
+.news-container {
+    margin-top: 0px;
+    overflow: auto;
+    max-height: 700px;
+    margin-left: -16px;
+    overflow-x: hidden;
+    scrollbar-width: thin;           
+    scrollbar-color: #888 transparent; 
+}
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    flex: auto 0;
+}
+.footer-container .footer-text {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: 0.75rem;
+    line-height: 166%;
+    letter-spacing: 0.4px;
+    text-align: center;
+    color: $text-primary;
+    max-width: 1400px;
+}
+
+.footer-container .footer-link {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: 0.75rem;
+    line-height: 166%;
+    letter-spacing: 0.4px;
+    text-align: center;
+    color: $primary-main
+}
+.header-container {
+    background-color: white;
+    width: 100%;
+    height: 102px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-container .header-text {
+    font-family: $font-family;
+    font-weight: $font-weight-semibold;
+    font-size: 1.5rem;
+    line-height: 133%;
+    letter-spacing: 0px;
+    vertical-align: bottom;
+    color: $eit-primary-dark;
+    text-align: center;
+    padding: 0px 1%;
+}
+.toolbar-container {
+    background-color: $primary-main;
+    max-width: 100% !important;
+}
+.toolbar-container .toolbar-text {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0.15px;
+    color: $primary-contrast-text;
+    
+}
+.toolbar-container .toolbar-text:hover {
+    cursor: pointer;
+    color: $eit-primary-200 !important;
+}
+.menu-container .MuiPaper-root {
+    border-radius: 0px;
+}
+.menu-container .menu-item .menu-text span {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0.15px;
+    color: $text-primary;
+}
+.menu-container .menu-item {
+    padding: 6px 16px;
+    border-bottom:#0000001F 2px solid;
+    .profile-badge {
+        background-color: $eit-primaty-400;
+        color: white !important;
+        border-radius: 5px;
+        min-width: 40px;
+        width: 40px;
+        font-weight: bold !important;
+        float: right;
+        text-align: center;
+        margin-left: 8px;
+    }
+}
+.menu-container.profile-menu .MuiPaper-root{
+    max-height: 400px;
+}
+.menu-container .menu-item:hover {
+    background-color: white;
+}
+.menu-container .menu-item:hover .menu-text span {
+    cursor: pointer;
+    color:$primary-main !important;
+}
+
+.menu-container .menu-item .menu-divider {
+    background-color: #0000001F;
+}
+.menu-container .menu-item:hover  {
+    cursor: pointer;
+    border-bottom:#015B944D 2px solid;
+}
+
+.eit-tabs {
+    background-color: $eit-primary-dark;
+    .eit-tabs-item {
+        max-width: 170px;
+        height: 50px;
+        text-transform: none;
+        outline: none;
+        min-width: 0;
+        padding-left: 5px;
+        padding-right: 5px;
+        img {
+            width: 22px;
+            height: 22px;
+            padding-right: 8px;
+        }
+        .eit-tabs-item-text {
+            font-family: $font-family;
+            font-weight: $font-weight-medium;
+            color: $primary-contrast-text;
+            font-size: $font-size-text-small;
+            line-height: 12px;
+            letter-spacing: 0.14px;
+            text-align: center;
+        }
+    }
+    .Mui-selected  {
+        .eit-tabs-item-text{
+                color: $eit-primary-200 !important;
+        }
+    }
+    .eit-tab-indicator {
+        background-color: $eit-primary-200;
+        bottom: 2px;
+    }
+    .eit-tab-scroll-button {
+        color: $primary-contrast-text;
+    }
+}
+.eit-details-item {
+    .eit-details-item-row {
+        border-bottom: 1px solid #0000001F;
+        .eit-details-item-row-title span{
+            font-family: $font-family;
+            font-weight: 700;
+            font-style: bold;
+            font-size: $font-size-text-small;
+            line-height: 143%;
+            letter-spacing: 0.1px;
+            text-transform: uppercase;
+            color: $primary-main;
+        }
+        .eit-details-item-row-value span{
+              font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: $font-size-text;
+            line-height: 143%;
+            letter-spacing: 0.17px;
+            color: $text-primary;
+        }
+    }
+    .eit-details-item-row:nth-of-type(2n+2) {
+        background-color: #FFFFFF0A;
+    }
+     .eit-details-item-row:nth-of-type(2n+1)  {
+        background-color: #FAFAFA;
+    }
+}
+.not-found{
+    background-color: #FFF4E5;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 4px;
+    .warning-icon {
+        color: $warning-color;
+        width: 22px;
+        height: 22px;
+    }
+    .text-title{
+        font-family: $font-family;
+        font-weight: $font-weight-semibold;
+        font-size: 13px;
+        line-height: 150%;
+        letter-spacing: 0.15px;
+        color: #663C00;
+        padding: 8px;
+    }
+    .text-subtitle{
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: #663C00;
+    }   
+}
+.accordion-sum.level2 {
+    background-color: #FFFFFF0A !important;
+    color:$primary-main;
+}
+.accordion-sum.level1 {
+    background-color: $primary-main !important;
+    color: $primary-contrast-text;
+}
+
+.details-level1-expand-icon {
+    color: #FFFFFF
+}
+.details-level2-expand-icon {
+    color: $primary-main
+}
+.details-container {
+    border-radius: 0px !important;
+    gap: 4px;
+    display: flex;
+    flex-direction: column;
+    .details-level1-accordion {
+       
+        border-radius: 0px !important;
+        .details-level1-accordion-summary{
+            max-height: 30px;
+            min-height: 30px;
+            padding-left: 8px;
+            .MuiAccordionSummary-content {
+                align-items: center;
+            }
+            .details-level1-accordion-summary-counter {
+                background-color: transparent;
+                color: #FFFFFF;
+                width: 28px;
+                height: 21px;
+                align-self: center;
+                border: 2px solid #FFFFFF;
+                border-radius: 4px;
+                font-family: $font-family;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: $font-size-text-small;
+                line-height: 143%;
+                letter-spacing: 0.1px;
+                text-transform: uppercase;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: $primary-contrast-text;
+                margin: 0px 8px 0px 0px;
+            }
+            .details-level1-accordion-summary-text {
+                font-family: $font-family;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: $font-size-text-small;
+                line-height: 143%;
+                letter-spacing: 0.1px;
+                text-transform: uppercase;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: $primary-contrast-text;
+                flex: 1;
+            }
+            .details-level1-summary-buttons {
+                float: right;
+                display: flex;
+                flex-direction: row;
+                padding: 0px 16px;
+                gap: 16px;
+                .MuiIconButton-root {
+                    background-color: $primary-main;
+                    border-radius: 4px;
+                    width: 30px;
+                    height: 30px;
+                    padding: 0px;
+                    img {
+                        width: 18px;
+                        height: 18px;
+                        padding: 0px;
+                    }
+                }
+            }
+        }
+        .details-level1-accordion-details {
+            padding: 8px 16px 16px 16px;
+            height: 100%;
+            .details-level1-pagination {
+                .MuiTablePagination-selectLabel, .MuiInputBase-input, .MuiTablePagination-displayedRows {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: 0.75rem;
+                    line-height: 166%;
+                    letter-spacing: 0.4px;
+                }
+                svg {
+                    color: $primary-main
+                }
+                .Mui-disabled svg {
+                    color: $primary-main-disabled
+                }
+                .MuiPaper-root {
+                    border-radius: 0px;
+                }
+            
+            }
+            .details-level2-accordion {
+                border-bottom: 1px solid $primary-main;
+                border-radius: 0px !important;
+                .details-level2-accordion-summary{
+                    padding: 0px !important;
+                    .details-level2-summary-buttons {
+                        float: right;
+                        display: flex;
+                        flex-direction: row;
+                        padding: 0px 16px;
+                        gap: 16px;
+                        .MuiIconButton-root {
+                            background-color: $primary-main;
+                            border-radius: 4px;
+                            width: 30px;
+                            height: 30px;
+                            padding: 0px;
+                            img {
+                                width: 18px;
+                                height: 18px;
+                                padding: 0px;
+                            }
+                        }
+                    }
+
+                    .details-level2-accordion-summary-text{
+                        font-family: $font-family;
+                        font-weight: $font-weight-regualar;
+                        font-size: $font-size-text;
+                        line-height: 143%;
+                        letter-spacing: 0.17px;
+                        color: $primary-main;
+                    }
+                }
+                .details-level2-accordion-details{
+                    padding: 0;
+                    margin: 0;
+                }
+            }
+        }
+        
+    }
+}
+.MuiPopover-root.MuiMenu-root.MuiModal-root {
+    .MuiPaper-root.MuiPaper-rounded
+    {
+        border-radius: 0;
+    }
+    ul {
+        li {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: 14px;
+            line-height: 150%;
+            letter-spacing: 0.15px;
+            color: $text-primary;
+            padding: 6px 16px;
+            background-color: white;
+            border-bottom:#0000001F 2px solid;
+        }
+    
+        li:hover {
+            background-color: white;
+            cursor: pointer;
+            color:$primary-main !important;
+            border-bottom:#015B944D 2px solid;
+        }
+    }
+}
+.MuiAutocomplete-popper .MuiAutocomplete-paper {
+    .MuiPaper-root.MuiPaper-rounded
+    {
+        border-radius: 0;
+    }
+    .MuiAutocomplete-noOptions {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 150%;
+        letter-spacing: 0.15px;
+        color: $text-primary;
+        padding: 6px 16px;
+        background-color: white;
+    }
+    ul {
+        padding-top: 0px;
+        .MuiAutocomplete-groupLabel{
+            font-family: $font-family;
+            font-weight: 700;
+            font-size: $font-size-text-small;
+            line-height: 143%;
+            letter-spacing: 0.1px;
+            text-transform: uppercase;
+            color: #015B94;
+            padding: 8px 16px;
+            background-color: #FAFAFA;
+            border-bottom: 1px solid;
+        }
+        li {
+            padding: 0;
+            ul {
+                li {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: 14px;
+                    line-height: 150%;
+                    letter-spacing: 0.15px;
+                    color: $text-primary;
+                    padding: 6px 16px;
+                    background-color: white;
+                    border-bottom:#0000001F 2px solid;
+                }
+                li:hover {
+                    background-color: white;
+                    cursor: pointer;
+                    color:$primary-main !important;
+                    border-bottom:#015B944D 2px solid;
+                }
+            }
+        }
+    }
+    ul {
+        li.MuiAutocomplete-option {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: 14px;
+            line-height: 150%;
+            letter-spacing: 0.15px;
+            color: $text-primary;
+            padding: 6px 16px;
+            background-color: white;
+            border-bottom:#0000001F 2px solid;
+        }
+        li:hover {
+            background-color: white;
+            cursor: pointer;
+            color:$primary-main !important;
+            border-bottom:#015B944D 2px solid;
+        }
+    }
+}
+.MuiAutocomplete-noOptions {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 150%;
+    letter-spacing: 0.15px;
+    color: $text-primary;
+    padding: 6px 16px;
+    background-color: white;
+}
+.table-filters-container {
+    .table-scroll {
+        display: flex;
+        width: 100%;
+        padding-right: 5px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        height: 50px;
+        margin-top: -3px;
+
+        &::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: #015B94;
+        }
+
+        &::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    }
+    .table-filters-items{
+        gap: 16px;
+        .table-filters-item-double, .table-filters-item {
+            min-width: 260px;
+            max-width: 400px;
+            position: relative;
+            flex-direction: row;
+            display: flex;
+            padding: 16px 0px;
+            gap: 16px;
+            .table-filters-item-child {
+                display: flex;
+                flex:1;
+                justify-content: center;
+                align-items: center;
+                .form-control-edit-field {
+                    padding-top: 6px;
+                    .textFieldCreatePanel .MuiInputBase-root {
+                        padding: 0px;
+                    }
+                } 
+                .textFieldCreatePanel .MuiInputBase-root {
+                    padding: 0px;
+                }
+                .textFieldCreatePanel .MuiSelect-select {
+                }
+                .labelCreatePanel {
+                    font-size: 15px;
+                    transform: translate(14px, -6px) scale(0.95) ;
+                    background: white;
+                    padding-left: 5px;
+                    padding-right: 5px ;
+                    font-family: $font-family;
+                    font-weight: $font-weight-semibold;
+                    font-size: $font-size-text-small;
+                    line-height: 12px;
+                    letter-spacing: 0.15px;
+                    vertical-align: middle;
+                }
+                .MuiOutlinedInput-input {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: $font-size-text-small;
+                    line-height: 12px;
+                    letter-spacing: 0.15px;
+                    padding-left: 6px;
+                    padding-top: 8px ;
+                    padding-bottom: 8px ;
+                    max-width: calc(100% - 60px);
+                    text-overflow: ellipsis;
+                    overflow: hidden;
+                    white-space: nowrap;
+                }
+                .MuiAutocomplete-root, .MuiFormControl-root {
+                    width: 100%;
+                }
+                svg {
+                    color: $primary-main
+                }
+            }
+        }
+        .table-filters-item{
+            min-width: 250px;
+            max-width: 350px;
+            padding: 19px 0px 13px 0px;
+        }
+    }
+     .table-filters-buttons{
+        display: flex;
+        flex-direction: row;
+        svg {
+            color: $primary-main
+        }
+
+     }
+}
+.table-container {
+    .table-app {
+        .th-tr-app{
+            height: 40px;
+            background-color: $primary-main;
+            border-bottom: 1px solid #0000001F;
+            .th-app {
+                height: 40px;
+                padding: 0;
+                text-align: start;
+                justify-content: start;
+                border: none;
+                p {
+                    font-family: $font-family;
+                    font-weight: 700;
+                    font-size: $font-size-text;
+                    line-height: 24px;
+                    letter-spacing: 0.17px;
+                    text-transform: uppercase;
+                    color: $primary-contrast-text;
+                    padding: 0px 16px;
+                }
+            }
+        }
+        .tbody-app {
+            .tr-app{
+                height: 42px;
+                .td-app {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: $font-size-text;
+                    line-height: 143%;
+                    letter-spacing: 0.17px;
+                    vertical-align: middle;
+                    border: none;
+                    padding: 16px;
+                    border-bottom: 1px solid #0000001F;
+                }
+                div {
+                    .table-row-btn {
+                        width: 30px;
+                        min-width: 30px;
+                        height: 30px;
+                        opacity: 1;
+                        border-radius: 4px;
+                        background-color: $primary-main;
+                        padding: 0px;
+                        margin: 0px;
+                        img {
+                            width: 16px;
+                            height: 16px;
+                        }
+                    }
+                }
+            }
+            .tr-app:nth-of-type(2n+2) .td-app {
+                background-color: #FFFFFF0A;
+            }
+            .tr-app:nth-of-type(2n+1) .td-app {
+                background-color: #FAFAFA;
+            }
+            .tr-app:hover .td-app{
+                background-color: #dbdbdbae;
+                box-shadow: 0px 2px 2px -1px rgb(153, 153, 153);
+                z-index: 1;
+            }
+        }
+    }
+    .table-pagination {
+        .MuiTablePagination-selectLabel, .MuiInputBase-input, .MuiTablePagination-displayedRows {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: 0.75rem;
+            line-height: 166%;
+            letter-spacing: 0.4px;
+        }
+        svg {
+            color: $primary-main
+        }
+        .Mui-disabled svg {
+            color: $primary-main-disabled
+        }
+        .MuiPaper-root {
+            border-radius: 0px;
+        }
+       
+    }
+     .table-pagination-btn, .table-pagination-btn:hover {
+        width: 30px;
+        min-width: 30px;
+        height: 30px;
+        opacity: 1;
+        border-radius: 4px;
+        background-color: $primary-main;
+        padding: 0px;
+        margin: 0px;
+        img {
+            width: 16px;
+            height: 16px;
+        }
+    }
+    .text-loader {
+        font-family: $font-family;
+        font-weight: bold;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+}
+.map-view-overlay {
+    .buttons-layout {
+        div {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            .btn.btn-light {
+                width: 44px;
+                min-width: 44px;
+                height: 44px;
+                min-height: 44px;
+                opacity: 1;
+                border-radius: 4px;
+                background-color: $primary-main;
+                padding: 0px;
+                margin: 0px !important;
+                img {
+                    filter: none;
+                    width: 22px;
+                    height: 22px;
+                }
+            }
+        }
+        .btn-group {
+            .button-menu {
+                background-color: transparent;
+                box-shadow: none;
+                max-height: 170px;
+                .buttons-grid {
+                    flex-direction: row;
+                    gap: 16px;
+                    max-width: 170px;
+                    .btn.btn-light {
+                        width: 44px;
+                        min-width: 44px;
+                        height: 44px;
+                        min-height: 44px;
+                        opacity: 1;
+                        border-radius: 4px;
+                        background-color: $primary-main;
+                        padding: 0px;
+                        margin: 0px !important;
+                        overflow: hidden;
+                        img {
+                            filter: none;
+                            width: 44px;
+                            height: 44px;
+                        }
+                    }
+                }
+            }
+        } 
+    }
+}
+.map-btn-container {
+    .left-column {
+        display: flex;
+        flex-direction: column;
+        padding-top: 60px;
+        gap: 16px;
+        .map-button { 
+            width: 44px;
+            min-width: 44px;
+            height: 44px;
+            opacity: 1;
+            border-radius: 4px;
+            background-color: $primary-main;
+            padding: 0px;
+            margin: 0px;
+            img {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+    .right-column {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        .map-button {
+            width: 44px;
+            min-width: 44px;
+            height: 44px;
+            opacity: 1;
+            border-radius: 4px;
+            background-color: $primary-main;
+            padding: 0px;
+            margin: 0px;
+            img {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+}
+.service-info-container {
+    .service-info-table {
+        border-collapse: collapse;
+        tr {
+            border-bottom: 1px solid #0000001F;
+            td:nth-of-type(1) {
+                p {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: $font-size-text;
+                    line-height: 143%;
+                    letter-spacing: 0.17px;
+                    color: $primary-main
+                }
+            }
+            td:nth-of-type(2) {
+                p {
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: $font-size-text;
+                    line-height: 143%;
+                    letter-spacing: 0.17px;
+                    color: $text-primary;
+                }
+            }
+        }
+    }
+    .service51-info-label {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+        a {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            color: $primary-main
+        }
+    }
+}
+
+.search-layout {
+    .advanced-search-wrapper {
+        min-height: 45px;
+    }
+    p, .search-input {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+
+}
+.content-panel {
+    padding: 16px;
+    padding-right: 8px;
+    max-width: calc(100% - 24px);
+    overflow-x: hidden;
+    max-height: calc(100% - 42px);
+    width: 100%;
+    align-items: center;
+    flex: 1;
+    .required-mark{
+        font-weight: bold;
+        font-size: 15px;
+    }
+    .MuiFormLabel-asterisk {
+        font-weight: bold;
+        font-size: 15px;
+    }
+    .text-loader {
+        font-family: $font-family;
+        font-weight: bold;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .panel-title {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: 1rem;
+        line-height: 150%;
+        letter-spacing: 0.15px;
+        text-align: center;
+        vertical-align: middle;
+        color: $primary-main;
+        max-width: calc(100% - 36px);
+    }
+    .stepper-title {
+        font-family: $font-family;
+        font-weight: 700;
+        font-size: $font-size-text-small;
+        line-height: 143%;
+        letter-spacing: 0.1px;
+        text-align: center;
+        text-transform: uppercase;
+        color: $primary-main
+    }
+    .text-highlight {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $primary-main;
+    }
+    .text {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .checkbox span {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .MuiStepper-root {
+        .MuiStepButton-root {
+            .MuiStepLabel-label {
+                font-family: $font-family;
+                font-weight: 700;
+                font-size: $font-size-text-small;
+                line-height: 143%;
+                letter-spacing: 0.1px;
+                text-align: center;
+                text-transform: uppercase;
+                color: $primary-main
+            } 
+        }
+    }
+    
+    .form-control-edit-field {
+        padding-top: 6px;
+        .textFieldCreatePanel .MuiInputBase-root {
+            padding: 0px;
+        }
+    } 
+    .textFieldMultilineCreatePanel .MuiInputBase-root {
+        padding: 0px;
+        textarea {
+            white-space: pre-wrap;
+            overflow: auto;
+        }
+    }
+    
+    .textFieldCreatePanel .MuiInputBase-root {
+        padding: 0px;
+        height: 40px;
+    }
+    .textFieldCreatePanel .MuiSelect-select {
+        padding-top: 11px;
+        padding-bottom: 11px;
+    }
+    .multiFieldCreatePanel .MuiInputBase-root {
+        padding: 0px;
+        height: 60px;
+    } 
+    .multiFieldCreatePanel .MuiSelect-select {
+        padding-top: 11px;
+        padding-bottom: 11px;
+    }
+    .multiFieldCreatePanel .MuiInputBase-input {
+        white-space: pre-wrap;
+        overflow: auto;
+    }
+    .labelCreatePanel {
+        font-size: 15px;
+        transform: translate(14px, -6px) scale(0.95) ;
+        background: white;
+        padding-left: 5px;
+        padding-right: 5px ;
+        font-family: $font-family;
+        font-weight: $font-weight-semibold;
+        font-size: $font-size-text-small;
+        line-height: 12px;
+        letter-spacing: 0.15px;
+        vertical-align: middle;
+    }
+    .MuiOutlinedInput-input {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text-small;
+        line-height: 12px;
+        letter-spacing: 0.15px;
+        padding-left: 6px;
+        padding-top: 8px ;
+        padding-bottom: 8px ;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+    .MuiInputAdornment-root {
+        width: 45px;
+    }
+    .MuiAutocomplete-root, .MuiFormControl-root {
+        width: 100%;
+    }
+    .MuiAutocomplete-root 
+    {
+        .MuiChip-root {
+            border: 2px solid $primary-main;
+            background: transparent;
+            color: $primary-main;
+            margin-top: 8px;
+            .MuiChip-label { 
+                font-family: $font-family;
+                font-weight: $font-weight-regualar;
+                font-size: $font-size-text;
+                line-height: 143%;
+                letter-spacing: 0.17px;
+                color: $primary-main;
+            }
+            svg {
+                color: $primary-main;
+            }
+        }
+    }
+    svg {
+        color: $primary-main
+    }
+    .chip {
+        border: 2px solid $primary-main;
+        background: transparent;
+        color: $primary-main;
+        margin-top: 8px;
+        .MuiChip-label { 
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: $font-size-text;
+            line-height: 143%;
+            letter-spacing: 0.17px;
+            color: $primary-main;
+        }
+        svg {
+            color: $primary-main;
+        }
+    }
+    .group-container{
+        display: flex;
+        justify-content: center;
+        .grouped-button {
+            width: 40px;
+            height: 40px;
+            opacity: 1;
+            border: 1px solid $primary-main;
+            padding: 8px;
+            border-radius: 0px;
+            img {
+                width: 22px;
+                height: 22px;
+            }
+        }
+        .grouped-button:last-child {
+            border-top-right-radius: 4px;
+            border-bottom-right-radius: 4px;
+        }
+        .grouped-button:first-child {
+            border-top-left-radius: 4px;
+            border-bottom-left-radius: 4px;
+        }
+    }
+    .area-group{
+        justify-content: center;
+        display: flex;
+        gap: 16px;
+    }
+    .regular-btn, .regular-btn:hover {
+        width: 30px;
+        height: 30px;
+        opacity: 1;
+        border: 1px solid $primary-main;
+        background-color: $primary-main;
+        padding: 8px;
+        border-radius: 4px;
+        img {
+            width: 18px;
+            height: 18px;
+        }
+    }
+    .submit-button {
+        font-family: $font-family;
+        font-weight: $font-weight-medium;
+        font-size: 0.875rem;
+        line-height: 24px;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        color: $primary-contrast-text;
+    }
+    .submit-small-button {
+        font-family: $font-family;
+        font-weight: $font-weight-medium;
+        font-size: 0.8125rem;
+        line-height: 22px;
+        letter-spacing: 0.46px;
+        text-transform: uppercase;
+        min: 30px;
+        color: $primary-contrast-text;
+    }
+  
+
+    .nav-container{
+        display: flex;
+        flex-direction: row; 
+        gap: 8px;
+        justify-content: center;
+        padding-bottom: 16px;
+    }
+    .navigation-button {
+        width: 40px;
+        height: 40px;
+        opacity: 1;
+        border: 1px solid $primary-main;
+        background-color: $primary-main;
+        padding: 8px;
+        border-radius: 4px;
+        img {
+            width: 18px;
+            height: 18px;
+        }
+    }
+    .navigation-button.Mui-disabled {
+        background-color: #0000001F;
+        border-color: #0000001F;
+    }
+    .navigation-button:hover {
+        background-color: $primary-main;
+    }
+    .link {
+        font-family: $font-family;
+        font-weight: 700;
+        font-size: $font-size-text-small;
+        line-height: 143%;
+        letter-spacing: 0.1px;
+        vertical-align: middle;
+        text-transform: uppercase;
+        text-decoration: underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 0%;
+        color: #0288D1;
+        display: flex;
+        gap: 8px;
+        flex-direction: row;
+        align-items: center;
+        svg {
+            width: 24px;
+            height: 24px;
+        }
+    }
+    .search-header{
+        max-height: 30px;
+        min-height: 30px;
+        padding-left: 8px;
+        background-color: $primary-main;
+        align-items: center;
+        display: flex;
+        .text {
+            font-family: $font-family;
+            font-weight: 700;
+            font-size: $font-size-text-small;
+            flex: 1;
+            line-height: 143%;
+            letter-spacing: 0.1px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            color: $primary-contrast-text;
+            float: left;
+        }
+        .eit-btns {
+            float: right;
+            display: flex;
+            flex-direction: row;
+            padding: 0px 16px;
+            gap: 8px;
+            .MuiIconButton-root {
+                background-color: $primary-main;
+                border-radius: 4px;
+                width: 30px;
+                height: 30px;
+                padding: 0px;
+                img {
+                    width: 18px;
+                    height: 18px;
+                    padding: 0px;
+                }
+            }
+        }
+    }
+    .accordion-container {
+        .level1-accordion {
+            border-radius: 0px !important;
+            .level1-accordion-summary{
+                max-height: 30px;
+                min-height: 30px;
+                padding-left: 8px;
+                .MuiAccordionSummary-content {
+                    align-items: center;
+                }
+                .level1-accordion-summary-counter {
+                    background-color: transparent;
+                    color: #FFFFFF;
+                    width: 28px;
+                    height: 21px;
+                    font-size: $font-size-text;
+                    align-self: center;
+                    border: 2px solid #FFFFFF;
+                    border-radius: 4px;
+                    font-family: $font-family;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: $font-size-text-small;
+                    line-height: 143%;
+                    letter-spacing: 0.1px;
+                    text-transform: uppercase;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    color: $primary-contrast-text;
+                    margin: 0px 8px 0px 0px;
+                }
+                .level1-accordion-summary-text {
+                    font-family: $font-family;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: $font-size-text-small;
+                    line-height: 143%;
+                    letter-spacing: 0.1px;
+                    text-transform: uppercase;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    color: $primary-contrast-text;
+                }
+                .level1-summary-buttons {
+                    float: right;
+                    display: flex;
+                    flex-direction: row;
+                    padding: 0px 16px;
+                    gap: 16px;
+                    .MuiIconButton-root {
+                        background-color: $primary-main;
+                        border-radius: 4px;
+                        width: 30px;
+                        height: 30px;
+                        padding: 0px;
+                        img {
+                            width: 18px;
+                            height: 18px;
+                            padding: 0px;
+                        }
+                    }
+                }
+                svg {
+                    color: white;
+                }
+            }
+            .level1-accordion-details {
+                padding: 8px 16px 16px 16px;
+                height: 100%;
+                .level1-pagination {
+                    .MuiTablePagination-selectLabel, .MuiInputBase-input, .MuiTablePagination-displayedRows, .MuiPaginationItem-root {
+                        font-family: $font-family;
+                        font-weight: $font-weight-regualar;
+                        font-size: 0.75rem;
+                        line-height: 166%;
+                        letter-spacing: 0.4px;
+                    }
+                    svg {
+                        color: $primary-main
+                    }
+                    .Mui-disabled svg {
+                        color: $primary-main-disabled
+                    }
+                    .MuiPaper-root {
+                        border-radius: 0px;
+                    }
+                
+                }
+                .level2-accordion {
+                    border-bottom: 1px solid $primary-main;
+                    border-radius: 0px !important;
+                    box-shadow: none;
+                    .level2-accordion-summary{
+                        padding: 0px !important;
+                        .level2-summary-buttons {
+                            float: right;
+                            display: flex;
+                            flex-direction: row;
+                            padding: 0px 16px;
+                            gap: 16px;
+                            .MuiIconButton-root {
+                                background-color: $primary-main;
+                                border-radius: 4px;
+                                width: 30px;
+                                height: 30px;
+                                padding: 0px;
+                                img {
+                                    width: 18px;
+                                    height: 18px;
+                                    padding: 0px;
+                                }
+                            }
+                        }
+                        .level2-accordion-summary-text{
+                            font-family: $font-family;
+                            font-weight: $font-weight-regualar;
+                            font-size: $font-size-text;
+                            line-height: 143%;
+                            letter-spacing: 0.17px;
+                            color: $primary-main;
+                        }
+                    }
+                    .level2-accordion-details{
+                        padding: 0;
+                        margin: 0;
+                        .link {
+                            font-family: $font-family;
+                            font-weight: 700;
+                            font-size: $font-size-text-small;
+                            line-height: 143%;
+                            letter-spacing: 0.1px;
+                            vertical-align: middle;
+                            text-transform: uppercase;
+                            text-decoration: underline;
+                            text-decoration-style: solid;
+                            text-decoration-thickness: 0%;
+                            color: #0288D1;
+                            display: flex;
+                            gap: 8px;
+                            flex-direction: row;
+                            align-items: center;
+                            svg {
+                                width: 24px;
+                                height: 24px;
+                            }
+                        }
+                    }
+                }
+            }
+            
+        }
+        .level2-accordion {
+            border-bottom: 1px solid $primary-main;
+            border-radius: 0px !important;
+            box-shadow: none;
+            .level2-accordion-summary{
+                padding: 0px !important;
+                .level2-summary-buttons {
+                    float: right;
+                    display: flex;
+                    flex-direction: row;
+                    padding: 0px 16px;
+                    gap: 16px;
+                    .MuiIconButton-root {
+                        background-color: $primary-main;
+                        border-radius: 4px;
+                        width: 30px;
+                        height: 30px;
+                        padding: 0px;
+                        img {
+                            width: 18px;
+                            height: 18px;
+                            padding: 0px;
+                        }
+                    }
+                }
+                .level2-accordion-summary-text{
+                    font-family: $font-family;
+                    font-weight: $font-weight-regualar;
+                    font-size: $font-size-text;
+                    line-height: 143%;
+                    letter-spacing: 0.17px;
+                    color: $primary-main;
+                }
+            }
+            .level2-accordion-details{
+                padding: 0;
+                margin: 0;
+                .link {
+                    font-family: $font-family;
+                    font-weight: 700;
+                    font-size: $font-size-text-small;
+                    line-height: 143%;
+                    letter-spacing: 0.1px;
+                    vertical-align: middle;
+                    text-transform: uppercase;
+                    text-decoration: underline;
+                    text-decoration-style: solid;
+                    text-decoration-thickness: 0%;
+                    color: #0288D1;
+                    display: flex;
+                    gap: 8px;
+                    flex-direction: row;
+                    align-items: center;
+                    svg {
+                        width: 24px;
+                        height: 24px;
+                    }
+                }
+            }
+        }
+    }
+    .item-row {
+        border-bottom: 1px solid #0000001F;
+        .item-row-title span, .item-row-title p{
+            font-family: $font-family;
+            font-weight: 700;
+            font-style: bold;
+            font-size: $font-size-text-small;
+            line-height: 143%;
+            letter-spacing: 0.1px;
+            text-transform: uppercase;
+            color: $primary-main;
+        }
+        .item-row-value span, .item-row-value p{
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: $font-size-text;
+            line-height: 143%;
+            letter-spacing: 0.17px;
+            color: $text-primary;
+        }
+    }
+    .item-row:nth-of-type(2n+2) {
+        background-color: #FFFFFF0A;
+    }
+    .item-row:nth-of-type(2n+1)  {
+        background-color: #FAFAFA;
+
+    }
+    .small-button {
+        width: 30px;
+        height: 30px;
+        opacity: 1;
+        border-radius: 4px;
+        padding: 5px;
+        img {
+            width: 20px;
+            height: 20px;
+        }
+        svg {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    .medium-button {
+        width: 44px;
+        height: 44px;
+        opacity: 1;
+        border-radius: 4px;
+        padding: 5px;
+        img {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    .red {
+        color: $red-color;
+    } 
+    .green {
+        color: $green-color;
+    }
+    .warn {
+        color: $warning-color;
+    }
+    .primary {
+        color: $primary-main;
+    }
+    .small-button.red, .medium-button.red {
+        background-color: $red-color;
+    }
+    .small-button.green, .medium-button.green {
+        background-color: $green-color;
+    }
+    .small-button.primary, .medium-button.primary {
+        background-color: $primary-main;
+    }
+    .ql-editor p, .ql-editor span {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text + 1;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .ql-editor h1 {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text + 4;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .ql-editor h2 {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text + 3;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .ql-editor h3 {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text + 2;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .coord-picker {
+        .tabs-container {
+            min-height: 40px;
+            .MuiTabs-flexContainer {
+                justify-content: center;
+                align-items: center;
+            }
+        }
+        .tab-text{
+            font-family: $font-family;
+            font-weight: $font-weight-medium;
+            font-size: 0.8125rem;
+            line-height: 22px;
+            letter-spacing: 0.46px;
+            text-transform: uppercase;
+            color: $primary-main;
+        }
+        .multiline-text {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: $font-size-text;
+            line-height: 143%;
+            letter-spacing: 0.17px;
+            color: $text-primary;
+            height: 96px;
+        }
+        div[role=tabpanel] {
+            width: 100%;
+        }
+    }
+}
+.esri-layer-list__item-title, .esri-legend__layer-caption, .esri-widget__heading, .esri-print__export-panel-container
+ {
+    font-family: $font-family;
+    font-weight: $font-weight-regualar;
+    font-size: $font-size-text;
+    line-height: 143%;
+    letter-spacing: 0.17px;
+    color: $text-primary;
+}
+
+.esri-widget__heading {
+    font-weight: $font-weight-semibold;
+}
+
+
+.system-info-header {
+    min-height: 48px;
+    p{
+        font-family: $font-family;
+        font-weight: $font-weight-semibold;
+        font-size: 1.25rem;
+        line-height: 130%;
+        letter-spacing: 0.15px;
+        vertical-align: middle;
+        flex: 1
+    }
+}
+.system-info-panel {
+    max-width: 1200px;
+    max-height: 810px;
+    padding: 0px 32px 16px 32px;
+    overflow-y: auto;
+    p {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $text-primary;
+    }
+    .info-highlight {
+        font-weight: 700;
+        color: $primary-main;
+    }
+    .info-bold {
+        font-weight: 700;
+    }
+    a {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: $font-size-text;
+        line-height: 143%;
+        letter-spacing: 0.17px;
+        color: $primary-main;
+    }
+    div {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        img {
+            width: 24px;
+            height: 24px;
+        }
+        p {
+            flex: 1
+        }
+    }
+    div.img-div{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 16px;
+        img {
+            width: auto;
+            height: auto;
+        }
+    }
+  
+}
+.hero-container {
+    .hero-content {
+        width: 496px;
+        height: 215px;
+        top: 50%;
+        left: 25%;
+        opacity: 1;
+        .hero-title {
+            font-family: $font-family;
+            font-weight: $font-weight-semibold;
+            font-size: 3.75rem;
+            line-height: 110.00000000000001%;
+            letter-spacing: -0.5px;
+            vertical-align: bottom;
+            color: $primary-contrast-text;
+        }
+        .hero-title {
+            font-family: $font-family;
+            font-weight: $font-weight-semibold;
+            font-size: 3.75rem;
+            line-height: 110.00000000000001%;
+            letter-spacing: -0.5px;
+            vertical-align: bottom;
+            color: $primary-contrast-text;
+        }
+        [data-animate] {
+            opacity: 0;
+            will-change: auto;
+        }
+
+        .animated {
+            transition: all 1s cubic-bezier(0.57, 0.08, 0.9, 0.36);
+            opacity: 1;
+        }
+    }
+    .hero-content-mobile {
+        top: 25%;
+        left: 50%;
+        opacity: 1;
+        .hero-title {
+            font-family: $font-family;
+            font-weight: $font-weight-semibold;
+            font-size: 2.75rem;
+            line-height: 110.00000000000001%;
+            letter-spacing: -0.5px;
+            vertical-align: bottom;
+            color: $primary-contrast-text;
+        }
+        [data-animate] {
+            opacity: 0;
+            will-change: auto;
+        }
+
+        .animated {
+            transition: all 1s cubic-bezier(0.57, 0.08, 0.9, 0.36);
+            opacity: 1;
+        }
+    }
+    .arrow-container {
+        bottom: 20px;
+        left: calc(50% - 24px);
+        position: absolute;
+        width: 48px;
+        animation: bounce 1600ms infinite cubic-bezier(0.445, 0.05, 0.55, 0.95);
+        cursor: pointer;
+        height: 29px;
+    }
+    .arrow-down {
+        height: 6px;
+        background: white;
+        transform: rotate(45deg);
+        transform-origin: 0% 0%;
+        border-radius: 5px;
+    }
+    .arrow-down:after {
+    content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        bottom: 0;
+        left: 100%;
+        border-radius: 5px;
+        background: white;
+        transform: rotate(-90deg);
+        transform-origin: 0% 100%;
+    }
+
+    @keyframes bounce {
+        50% {
+            transform: translateY(-8px);
+        }
+    }
+}
+.side-menu-container {
+    background-color: $primary-main;
+    padding: 8px;
+    .group-title {
+        font-family: $font-family;
+        font-weight: $font-weight-regualar;
+        font-size: 14px;
+        line-height: 150%;
+        letter-spacing: 0.15px;
+        color: $primary-contrast-text;
+        padding: 8px;
+        background-color: $primary-main;
+        border-bottom:#FFFFFF80 2px solid;
+        position: relative;
+        margin: 0px;
+        .MuiListItemButton-root{
+            padding: 0px;
+        }
+    }
+    .group-item {
+        border-bottom:#FFFFFF80 2px solid;
+        padding: 0px;
+        margin-left: 32px;
+        max-width: calc(100% - 32px);
+        .item-text {
+            font-family: $font-family;
+            font-weight: $font-weight-regualar;
+            font-size: 14px;
+            line-height: 150%;
+            letter-spacing: 0.15px;
+            padding: 8px;
+            color: $primary-contrast-text;
+        }
+        .MuiListItemButton-root{
+            padding: 0px;
+        }
+    }
+    
+    .item-tex:hover {
+        cursor: pointer;
+        color: $eit-primary-200 !important;
+    }
+    .group-item:hover {
+        cursor: pointer;
+        border-bottom: $eit-primary-200 2px solid;
+    }
+}
+
+

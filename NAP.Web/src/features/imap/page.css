@@ -1,0 +1,342 @@
+@import "@esri/calcite-components/dist/calcite/calcite.css";
+@import "@arcgis/core/assets/esri/themes/light/main.css";
+
+html,
+body {
+  font-family: var(--font-raleway);
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  max-width: 100%;
+}
+
+#root {
+  height: 100%;
+}
+
+#mapDiv,
+#mapLoader {
+  padding: 0;
+  margin: 0;
+  height: calc(100vh - 52px);
+  height: calc(100dvh - 52px);
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.esrimap-shell {
+  position: relative;
+}
+
+#mapDiv .calcite-mode-light,
+#mapLoader .calcite-mode-light {
+  --calcite-internal-duration-factor: 0.2;
+
+  /* font */
+  --calcite-font-family: var(--font-raleway);
+  --calcite-sans-family: var(--font-raleway);
+  --calcite-font-size--3: 0.5rem;
+  --calcite-font-size--2: 0.625rem;
+  --calcite-font-size--1: 0.75rem;
+  --calcite-font-size-0: 0.875rem;
+  --calcite-font-size-1: 1rem;
+  --calcite-font-size-2: 1.125rem;
+  --calcite-font-size-3: 1.375rem;
+  --calcite-font-size-4: 1.75rem;
+  --calcite-font-size-5: 2.125rem;
+  --calcite-font-size-6: 2.5rem;
+  --calcite-font-size-7: 2.875rem;
+  --calcite-font-size-8: 3.25rem;
+
+  /* colors */
+  --calcite-color-brand: #015B94;
+  --calcite-color-brand-hover: #FFCA28;
+  --calcite-color-brand-press: #FFCA28;
+
+  --calcite-action-background-color: #015B94;
+  --calcite-action-background-color-hover: #FFCA28;
+  --calcite-action-background-color-press: #FFCA28;
+
+  --calcite-action-text-color: #ffffff;
+  --calcite-action-text-color-hover: #015B94;
+  --calcite-action-text-color-press: #015B94;
+
+  --calcite-ui-icon-color: #ffffff;
+
+  --calcite-color-text-1: #323232;
+  --calcite-color-text-2: #323232;
+  --calcite-color-text-3: #ffffff;
+
+  /* border-radius */
+  --calcite-corner-radius: 4px;
+  --calcite-corner-radius-0: 4px;
+  --calcite-corner-radius-sharp: 4px;
+  --calcite-corner-radius-none: 4px;
+  --calcite-corner-radius-xs: 4px;
+  --calcite-corner-radius-sm: 4px;
+  --calcite-corner-radius-round: 4px;
+  --calcite-corner-radius-pill: 100%;
+  --calcite-border-radius-base: 4px;
+  --calcite-border-radius-round: 4px;
+  --calcite-button-corner-radius: 4px;
+  --calcite-internal-button-corner-radius: 4px;
+
+  --calcite-panel-header-action-background-color: var(--calcite-color-brand);
+  --calcite-flow-header-action-background-color: var(--calcite-color-brand);
+  --calcite-flow-header-action-background-color-hover: var(--calcite-color-brand-hover);
+  --calcite-flow-header-background-color: var(--calcite-color-brand);
+  --calcite-flow-heading-text-color: var(--calcite-color-text-3);
+  --calcite-flow-description-text-color: #ffffff;
+  --calcite-panel-description-text-color: #ffffff;
+  --calcite-panel-heading-text-color: #ffffff;
+
+  /* outline */
+  --calcite-color-focus: transparent;
+  --calcite-internal-color-focus: transparent;
+  --calcite-border-width-md: 0;
+  --calcite-offset-invert-focus: 0;
+}
+
+#mapDiv .esri-features__container:not(:empty) {
+  padding: 0;
+}
+
+#mapDiv .header-actions--end.header-actions {
+  --calcite-panel-header-action-background-color: #015B94;
+}
+
+#mapDiv .search-wrapper {
+  position: relative;
+}
+
+#mapDiv .search-loading {
+  position: absolute;
+  display: none;
+  top: calc(100% - 10px);
+  left: 30px;
+  right: 0;
+  padding: 8px 12px;
+  font-size: 13px;
+  background: var(--calcite-ui-foreground-1, #fff);
+  color: var(--calcite-ui-text-2, #6a6a6a);
+  border-radius: 4px;
+  box-shadow: 0 2px 12px #0000002e;
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+#mapDiv .search-overlay {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+  cursor: pointer;
+}
+
+#mapDiv .esri-features__content-feature>calcite-action-bar,
+#mapDiv .esri-widget__heading.esri-features__heading,
+#mapDiv .esri-features__footer {
+  color: #ffffff;
+  --calcite-color-foreground-1: #015B94;
+}
+
+#mapDiv .esri-layer-list__visible-toggle {
+  --calcite-ui-icon-color: #015B94;
+}
+
+#mapDiv .esri-widget {
+  border-radius: 4px;
+  font-family: var(--font-raleway);
+}
+
+#mapDiv .esri-widget--button,
+#mapDiv .esri-zoom .esri-widget--button {
+  --calcite-internal-button-background-color: #015B94;
+  background-color: #015B94;
+  color: #015B94;
+  --calcite-color-text-3: #ffffff;
+}
+
+#mapDiv .esri-widget--button:hover,
+#mapDiv .esri-zoom .esri-widget--button:hover {
+  --calcite-button-background-color: #FFCA28;
+  background-color: #FFCA28;
+  color: #FFCA28;
+}
+
+#mapDiv .esri-widget--button:active,
+#mapDiv .esri-zoom .esri-widget--button:active {
+  background-color: #FFCA28;
+  color: #FFCA28;
+}
+
+#mapDiv .esri-zoom .esri-widget--button:last-child {
+  border-top: 0;
+}
+
+#mapDiv calcite-action-bar {
+  --calcite-color-foreground-1: transparent;
+}
+
+#mapDiv calcite-action.actionBar {
+  --calcite-action-background-color: #015B94;
+  --calcite-action-text-color: white;
+}
+
+#mapDiv calcite-action.actionBar[active] {
+  --calcite-action-background-color: #FFCA28;
+  --calcite-action-text-color-press: #015B94;
+}
+
+@media (hover: none) {
+  #mapDiv calcite-action.actionBar {
+    --calcite-action-background-color-hover: #015B94;
+    --calcite-action-text-color-press: #fff;
+  }
+
+  #mapDiv calcite-action.actionBar[active] {
+    --calcite-action-background-color: #FFCA28;
+    --calcite-action-background-color-hover: #FFCA28;
+    --calcite-action-background-color-press: #FFCA28;
+    --calcite-action-text-color-press: #015B94;
+  }
+}
+
+#mapDiv calcite-action-bar {
+  --calcite-action-bar-shadow: none;
+}
+
+#mapDiv .actionBar-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  max-height: 34px;
+}
+
+#mapDiv calcite-list-item {
+  --calcite-color-focus: transparent;
+  --calcite-icon-color: #015B94;
+}
+
+#mapDiv calcite-dropdown>calcite-button {
+  --calcite-icon-color: white;
+  --calcite-color-foreground-1: #015B94;
+  --calcite-color-foreground-2: #FFCA28;
+  --calcite-color-foreground-3: #015B94;
+  --calcite-internal-button-border-color: #015B94;
+}
+
+#mapDiv calcite-dropdown>calcite-button:focus-visible {
+  outline: none;
+}
+
+#mapDiv .arcgis-search__container,
+#mapDiv .esri-zoom {
+  background-color: #d3d3d3;
+  border-radius: 4px;
+}
+
+#mapDiv .arcgis-search__container {
+  height: 32px;
+}
+
+#mapDiv calcite-dropdown-item,
+#mapDiv calcite-autocomplete {
+  --calcite-color-text-3: #323232;
+}
+
+#mapDiv #search-widget-container {
+  display: flex;
+  z-index: 9999;
+}
+
+#mapDiv #layerlist-container {
+  display: flex;
+  align-items: flex-end;
+}
+
+#mapDiv arcgis-layer-list {
+  max-height: 50vh;
+  max-width: 300px;
+  overflow: auto;
+}
+
+#mapDiv .esri-ui .esri-popup .esri-widget__heading {
+  font-size: 0.8rem;
+  color: #ffffff;
+}
+
+#mapDiv .esri-popup__main-container {
+  max-height: 60vh;
+}
+
+@media (max-width: 767px) {
+  #mapDiv .esri-ui-inner-container.esri-ui-corner-container {
+    margin-bottom: 2vh;
+  }
+
+  #mapDiv .esri-popup__main-container {
+    width: 100vw;
+    max-height: 60vh;
+    margin-left: 2vw;
+    margin-right: 2vw;
+    margin-bottom: 4vh;
+    max-width: 460px;
+  }
+
+  #mapDiv .esri-ui .esri-popup--is-docked {
+    margin: 0;
+  }
+
+  #mapDiv .arcgis-search__container {
+    height: 48px;
+  }
+
+  #mapDiv .esri-widget--button {
+    height: 48px;
+    width: 48px;
+  }
+
+  #mapDiv #locateButton {
+    height: 51px;
+    width: 51px;
+  }
+
+  #mapDiv calcite-action.actionBar {
+    --calcite-action-background-color-hover: #015B94;
+    --calcite-action-text-color-press: #fff;
+  }
+
+  #mapDiv calcite-action.actionBar[active] {
+    --calcite-action-background-color: #FFCA28;
+    --calcite-action-background-color-hover: #FFCA28;
+    --calcite-action-background-color-press: #FFCA28;
+    --calcite-action-text-color-press: #015B94;
+  }
+}
+
+@layer base {
+
+  @media (max-width: 767px) {
+
+    #mapDiv .esri-attribution,
+    #mapDiv .esri-ui-corner {
+      display: flex !important;
+      z-index: unset !important;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --calcite-internal-duration-factor: 0.2 !important;
+  }
+}

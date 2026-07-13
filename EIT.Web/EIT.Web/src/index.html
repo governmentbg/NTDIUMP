@@ -1,0 +1,478 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="x-ua-compatible" content="ie=edge" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<link rel="shortcut icon" href="#">
+	<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"> -->
+	<title></title>
+	<script>
+		function getCookie(cname) {
+			var name = cname + "=";
+			var ca = document.cookie.split(';');
+			for (var i = 0; i < ca.length; i++) {
+				var c = ca[i];
+				while (c.charAt(0) == ' ') {
+					c = c.substring(1);
+				}
+				if (c.indexOf(name) == 0) {
+					return c.substring(name.length, c.length);
+				}
+			}
+			return "";
+		}
+
+		// function setCookie(name, value, days) {
+		// 	var expires = "";
+		// 	if (days) {
+		// 		var date = new Date();
+		// 		date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+		// 		expires = "expires=" + date.toUTCString();
+		// 	}
+		// 	document.cookie = name + "=" + (value || "") + "; path=/;" + expires + '";' + 'domain=.' + window.location.host + ';';
+		// }
+
+		// function eraseCookie(name, paths) {
+		// 	var expires = new Date(0).toUTCString();
+		// 	document.cookie = name + '=; expires=' + expires;
+
+		// 	for (var i = 0, l = paths.length; i < l; i++) {
+		// 		document.cookie = name + '=; path=' + paths[i] + '; expires="' + expires + '";' + 'domain=.' + window.location.host + ';';
+		// 	}
+		// }
+
+		function setCookie(name, value, days) {
+			var expires = "";
+			if (days) {
+				var date = new Date();
+				date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+				expires = "; expires=" + date.toUTCString();
+			}
+			document.cookie = name + "=" + (value || "") + expires + "; path=/";
+		}
+
+		function eraseCookie(name, paths) {
+			var expires = new Date(0).toUTCString();
+			if (getCookie(name)) {
+				document.cookie = name + '=; expires=' + expires + '; path=/';
+				for (var i = 0, l = paths.length; i < l; i++) {
+					document.cookie = name + '=; path=' + paths[i] + '; expires=' + expires;
+				}
+			}
+		}
+
+		// function eraseCookie(name, paths) {
+		// 	var expires = new Date(0).toUTCString();
+		// 	document.cookie = name + '=; expires=' + expires;
+
+		// 	for (var i = 0, l = paths.length; i < l; i++) {
+		// 		document.cookie = name + "=; path=" + paths[i] + '; expires="' + expires + '";'
+		// 	}
+		// }
+
+
+		if (!window.locale) {
+			var search = location.search.substring(1);
+
+			if (search) {
+				var queryObject = JSON.parse('{"' + decodeURI(search).replace(/"/g, '\\"').replace(/&/g, '","').replace(/=/g, '":"') + '"}')
+				if (queryObject['configUrl']) {
+					window.configUrl = queryObject['configUrl'];
+				}
+				if (queryObject['specificUrl']) {
+					window.specificUrl = queryObject['specificUrl'];
+				}
+			}
+		}
+
+		if (!Object.entries) {
+			Object.entries = function (obj) {
+				var ownProps = Object.keys(obj),
+					i = ownProps.length,
+					resArray = new Array(i);
+				while (i--)
+					resArray[i] = [ownProps[i], obj[ownProps[i]]];
+
+				return resArray;
+			};
+		}
+
+		function getUrlParams() {
+			var resultParams = {};
+			var url = window.location.href;
+			var splittedUrl = url.split("?");
+			var urlParams = splittedUrl[1];
+			if (urlParams) {
+				var splittedUrlParams = urlParams.split("&");
+				for (var i = 0; i < splittedUrlParams.length; i++) {
+					var paramStr = splittedUrlParams[i];
+					var spittedParamStr = paramStr.split('=');
+					var key = spittedParamStr[0];
+					var value = spittedParamStr[1];
+					if (key && value) {
+						resultParams[key] = value;
+					}
+				}
+			}
+			return resultParams;
+		}
+
+
+		var ieMessage = "Моля, обновете версията на Internet Explorer";
+		if (window.locale != "bg") {
+			document.title = "";
+			var ieMessage = "Please update your Internet Explorer browser to the latest version";
+		}
+		else {
+			document.title = "";
+		}
+		function detectIE() {
+			var ua = window.navigator.userAgent;
+			var msie = ua.indexOf('MSIE ');
+			if (msie > 0) {
+				return parseInt(ua.substring(msie + 5, ua.indexOf('.', msie)), 10);
+			}
+
+			var trident = ua.indexOf('Trident/');
+			if (trident > 0) {
+				var rv = ua.indexOf('rv:');
+				return parseInt(ua.substring(rv + 3, ua.indexOf('.', rv)), 10);
+			}
+
+			var edge = ua.indexOf('Edge/');
+			if (edge > 0) {
+				return parseInt(ua.substring(edge + 5, ua.indexOf('.', edge)), 10);
+			}
+			return 0;
+		}
+		var head = document.getElementsByTagName('head')[0];
+		var js = document.createElement("script");
+		js.type = "text/javascript";
+		version = detectIE();
+		if (version) {
+			if (version >= 11) {
+				js.src = "global/ie_polyfills.html";
+				head.appendChild(js);
+			}
+			else {
+				alert(ieMessage);
+			}
+		}
+	</script>
+		<script>
+		(function (root, factory) {
+			"use strict";
+			if (typeof define === 'function' && define.amd) {
+				define(factory);
+			}
+			else if(typeof module !== 'undefined' && module.exports) {
+				module.exports = factory();
+			}
+			else {
+				root.SCS = factory();
+			}
+		}(this, function (undefined) {
+			"use strict";
+			var Base64={_keyStr:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",encode:function(e){var t="";var n,r,i,s,o,u,a;var f=0;e=Base64._utf8_encode(e);while(f<e.length){n=e.charCodeAt(f++);r=e.charCodeAt(f++);i=e.charCodeAt(f++);s=n>>2;o=(n&3)<<4|r>>4;u=(r&15)<<2|i>>6;a=i&63;if(isNaN(r)){u=a=64}else if(isNaN(i)){a=64}t=t+this._keyStr.charAt(s)+this._keyStr.charAt(o)+this._keyStr.charAt(u)+this._keyStr.charAt(a)}return t},decode:function(e){var t="";var n,r,i;var s,o,u,a;var f=0;e=e.replace(/[^A-Za-z0-9\+\/\=]/g,"");while(f<e.length){s=this._keyStr.indexOf(e.charAt(f++));o=this._keyStr.indexOf(e.charAt(f++));u=this._keyStr.indexOf(e.charAt(f++));a=this._keyStr.indexOf(e.charAt(f++));n=s<<2|o>>4;r=(o&15)<<4|u>>2;i=(u&3)<<6|a;t=t+String.fromCharCode(n);if(u!=64){t=t+String.fromCharCode(r)}if(a!=64){t=t+String.fromCharCode(i)}}t=Base64._utf8_decode(t);return t},_utf8_encode:function(e){e=e.replace(/\r\n/g,"\n");var t="";for(var n=0;n<e.length;n++){var r=e.charCodeAt(n);if(r<128){t+=String.fromCharCode(r)}else if(r>127&&r<2048){t+=String.fromCharCode(r>>6|192);t+=String.fromCharCode(r&63|128)}else{t+=String.fromCharCode(r>>12|224);t+=String.fromCharCode(r>>6&63|128);t+=String.fromCharCode(r&63|128)}}return t},_utf8_decode:function(e){var t="";var n=0;var c2,c3;var r=c2=c3=0;while(n<e.length){r=e.charCodeAt(n);if(r<128){t+=String.fromCharCode(r);n++}else if(r>191&&r<224){c2=e.charCodeAt(n+1);t+=String.fromCharCode((r&31)<<6|c2&63);n+=2}else{c2=e.charCodeAt(n+1);c3=e.charCodeAt(n+2);t+=String.fromCharCode((r&15)<<12|(c2&63)<<6|c3&63);n+=3}}return t}}
+			var request = function (url, data, method) {
+					if (method === undefined) {
+						method = data === undefined ? 'GET' : 'POST';
+					}
+					switch (method) {
+						case 'GET':
+						case 'HEAD':
+							return fetch(url, {
+								method : method
+							});
+						default:
+							return fetch(url, {
+								method: method,
+								cache: "no-store",
+								body: JSON.stringify(data)
+							});
+					}
+				},
+				discover = function (features) {
+					return new Promise(function (resolve, reject) {
+						var urls = [
+								"http://127.0.0.1:8090",
+								"https://127.0.0.1:8089",
+								"http://127.0.0.1:23125",
+								"https://127.0.0.1:23124",
+								"http://127.0.0.1:53951",
+								"https://127.0.0.1:53950"
+							],
+							failures = 0;
+						urls.forEach(function (v, i) {
+							request(v + '/version')
+								.then(function (response) {
+									if (parseInt(response.status, 10) !== 200) {
+										throw new Error(response.statusText);
+									}
+									return response.json();
+								})
+								.then(function (json) {
+									if (json.version === undefined ||
+										json.httpMethods === undefined ||
+										json.contentTypes === undefined ||
+										json.signatureTypes === undefined ||
+										json.selectorAvailable === undefined ||
+										json.hashAlgorithms === undefined
+									) {
+										throw new Error("Invalid SCS version response");
+									}
+									if (features) {
+										var i, tmp1, tmp2;
+										if (typeof features === 'function') {
+											if (!features(json)) {
+												throw new Error("Did not satisfy features");
+											}
+										} else {
+											for (i in features) {
+												if (features.hasOwnProperty(i)) {
+													if (!json[i]) {
+														throw new Error("Missing required key in version response");
+													}
+													if (typeof json[i] === "boolean" && json[i] !== features[i]) {
+														throw new Error("Invalid required boolean value");
+													}
+													if (typeof json[i] === "string") {
+														tmp1 = json[i].split(',').map(function (v) { return v.trim(); });
+														tmp2 = features[i].split(",").map(function (v) { return v.trim(); });
+														tmp2.forEach(function (v) {
+															if (tmp1.indexOf(v) === -1) {
+																throw new Error("Missing required array item");
+															}
+														});
+													}
+												}
+											}
+										}
+									}
+									return resolve({ url : v, version : json });
+								})
+								.then(null, function (ex) {
+									if (++ failures >= urls.length) {
+										reject(new Error("No compatible SCS found"));
+									}
+								});
+						});
+					});
+				},
+				invoke = function (method, data) {
+					return (current ? current : get()).then(function (scs) {
+						return request(scs.url + '/' + method, data)
+							//.then(null, function (error) {
+							//    //try again
+							//    return get().then(function (scs) {
+							//        return request(scs.url + '/' + method, data);
+							//    });
+							//})
+							.then(function (response) {
+								if (parseInt(response.status, 10) !== 200) {
+									throw new Error(response.statusText);
+								}
+								return response;
+							})
+							.then(function (response) {
+								return response.json();
+							})
+							.then(function (json) {
+								if (!json.status || json.status.toLowerCase() !== 'ok') {
+									var err = Error(json.reasonText || "Operation failed");
+									err.response = json;
+									throw err;
+								}
+								return json;
+							});
+					});
+				},
+				get = function (url, features, retries, timeout) {
+					url = url || jurl || 'https://sign.uslugi.io/java/stampitls.jnlp';
+					jurl = url;
+					retries = retries || 25;
+					timeout = timeout || 5000;
+					var cntr = 0;
+					return current = new Promise(function (resolve, reject) {
+						var check = function () {
+							discover(features)
+								.then(function (json) {
+									resolve(json);
+								})
+								.then(null, function () {
+									if (cntr === 0) {
+										// TODO: add is java installed check here
+										location.href = url;
+									}
+									if (++ cntr >= retries) {
+										reject('Could not discover service');
+									} else {
+										setTimeout(check, timeout);
+									}
+								});
+						};
+						check();
+					});
+				},
+				current = null;
+				var jurl = null;
+			return {
+				version : function () {
+					return (current ? current : get()).then(function (scs) {
+						return scs.version;
+					});
+				},
+				sign : function (data) {
+					if (typeof data === "string") {
+						data = {
+							content : Base64.encode(data)
+						};
+					}
+					return invoke('sign', data);
+				},
+				Base64Encode : function (data) {
+					return Base64.encode(data);
+				},
+				Base64Decode : function (data) {
+					return Base64.decode(data);
+				},
+				invoke : invoke,
+				get : get
+			};
+		}));
+	</script>
+	<script>
+		(function (root, factory) {
+			"use strict";
+			if (typeof define === 'function' && define.amd) {
+				define(['scs'], factory);
+			}
+			else if(typeof module !== 'undefined' && module.exports) {
+				module.exports = factory(require('scs'));
+			}
+			else {
+				factory(root.SCS);
+			}
+		}(this, function (SCS, undefined) {
+			"use strict";
+			SCS.signFile = function () {
+				return SCS.invoke('signer/signFile', {});
+			};
+			SCS.signFile = function (compress) {
+				return SCS.invoke('signer/signFile', {"compress" : compress});
+			};
+			SCS.signXML = function (data) {
+				return SCS.invoke('signer/sign', { "signatureType" : "xmldsig", "content" : SCS.Base64Encode(data)});
+			};
+			SCS.signXML = function (data, elementID) {
+				return SCS.invoke('signer/sign', { "signatureType" : "xmldsig", "elementID" : elementID, "content" : SCS.Base64Encode(data)});
+			};
+			SCS.signEx = function (data, charset, newline) {
+				return SCS.invoke('signer/sign', { "signatureType" : "signature", "charset" : charset, "newline" : newline, "content" : SCS.Base64Encode(data)});
+			};
+			SCS.signWin = function (data) {
+				return SCS.invoke('signer/sign', { "signatureType" : "signature", "charset" : "windows-1251", "newline" : "crlf", "content" : SCS.Base64Encode(data)});
+			};
+			SCS.signDigest = function (data) {
+				return SCS.invoke('signer/signDigest', { "signatureType" : "signature", "content" : SCS.Base64Encode(data)});
+			};
+			SCS.signRaw = function (data) {
+				return SCS.invoke('signer/sign', { "signatureType" : "raw", "content" : data});
+			};
+			SCS.signMultiple = function (data) {
+				var temp = [], i;
+				for (i = 0; i < data.length; i++) {
+					temp.push(SCS.Base64Encode(data[i]));
+				}
+				return SCS.invoke('signer/sign', { "signatureType" : "signature", "content" : temp });
+			};
+			SCS.signDigestMultiple = function (data) {
+				var temp = [], i;
+				for (i = 0; i < data.length; i++) {
+					temp.push(SCS.Base64Encode(data[i]));
+				}
+				return SCS.invoke('signer/signDigest', { "signatureType" : "signature", "content" : temp });
+			};
+			SCS.signDigestSID = function (data, sid) {
+				return SCS.invoke('signer/signDigest', { "signatureType" : "signature", "content" : SCS.Base64Encode(data), "sid" : sid});
+			};
+			SCS.signDigestSID = function (data, sid, ispades) {
+				return SCS.invoke('signer/signDigest', { "signatureType" : "signature", "content" : SCS.Base64Encode(data), "sid" : sid, "pades" : ispades});
+			};
+			SCS.signRawSID = function (data, sid) {
+				return SCS.invoke('signer/sign', { "signatureType" : "raw", "content" : data, "sid" : sid});
+			};
+			SCS.signRawDigestSID = function (data, sid) {
+				return SCS.invoke('signer/signDigest', { "signatureType" : "raw", "content" : SCS.Base64Encode(data), "sid" : sid});
+			};
+			SCS.signSID = function (data, sid) {
+				return SCS.invoke('signer/sign', { "signatureType" : "signature", "content" : SCS.Base64Encode(data), "sid" : sid});
+			};	
+			SCS.selectSigner = function () {
+				return SCS.invoke('signer/selectSigner', {});
+			};
+			SCS.selectSigner = function (sn, issuerCN) {
+				return SCS.invoke('signer/selectSigner', { "sn" : sn, "issuerCN" : issuerCN });
+			};
+			SCS.clearSigner = function () {
+				return SCS.invoke('signer/clearSigner', {});
+			};	
+		}));
+
+	</script>
+</head>
+
+<body>
+	<noscript> JavaScript is required in order to use this app. <a href="https://www.enable-javascript.com/">How to
+			enable?</a></noscript>
+	<!-- <div id="app">
+		<div id="initTitle"
+			style="margin: auto;margin-bottom: 100px;font-size: 30px;color: #6a9abf;z-index: 10;text-align: center;">ГИС
+			базирана електронна платформа</div>
+		<div id="initLoading" style=" position:absolute;
+						max-width:50%;
+						max-height:50%;
+						top:50%;
+						left:50%;
+						overflow:visible;">
+			<img src="init_loader.gif" style=" position:relative;
+							max-width:100%;
+							max-height:100%;
+							margin-top:-50%;
+							margin-left:-50%;" alt="Loading..." />
+		</div>
+	</div> -->
+	<!-- <div id="app" style="background-color: #508dca;"> -->
+	<div id="app" style="background-color: white">
+		<div id="initTitle"
+			style="margin: auto;margin-bottom: 100px;font-size: 30px;color: #508dca;z-index: 10;text-align: center;">ГИС
+			базирана електронна платформа</div>
+		<div id="initLoading" style=" position:absolute;
+				max-width:50%;
+				max-height:50%;
+				top:50%;
+				left:50%;
+				overflow:visible;">
+			<img src="predefined_loading_1.gif" style=" position:relative;
+					max-width:100%;
+					max-height:100%;
+					margin-top:-50%;
+					margin-left:-50%;" alt="Loading..." />
+		</div>
+	</div>
+	<script>
+		var initTitle = document.getElementById('initTitle');
+		initTitle.innerHTML = document.title;
+		if (version < 11 && version > 0) {
+			var initLoading = document.getElementById('initLoading');
+			initTitle.parentElement.removeChild(initTitle);
+			initLoading.parentElement.removeChild(initLoading);
+		}
+	</script>
+</body>
+
+</html>
