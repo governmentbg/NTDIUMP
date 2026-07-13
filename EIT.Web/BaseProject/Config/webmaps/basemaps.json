@@ -1,0 +1,244 @@
+{
+    "operationalLayers": [],
+    "baseMap": {
+        "baseMapLayers": [
+            {
+                "id": "World_Dark_Gray_Base",
+                "title": "World Dark Gray Canvas Base",
+                "visibility": true,
+                "opacity": 1,
+                "url": "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Base/MapServer",
+                "layerType": "ArcGISTiledMapServiceLayer"
+            },
+            {
+                "id": "World_Dark_Gray_Reference",
+                "title": "World Dark Gray Reference",
+                "visibility": true,
+                "opacity": 1,
+                "url": "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Reference/MapServer",
+                "layerType": "ArcGISTiledMapServiceLayer"
+            },
+            {
+                "id": "World_Imagery",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Imagery"
+            },
+            {
+                "id": "World_Boundaries_and_Places",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Boundaries and Places"
+            },
+            {
+                "id": "World_Street_Map",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Street Map"
+            },
+            {
+                "id": "World_Topo_Map",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Topographic Map"
+            },
+            {
+                "id": "World_Light_Gray_Base",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Light Gray Canvas Base"
+            },
+            {
+                "id": "World_Light_Gray_Reference",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Light Gray Reference"
+            },
+            {
+                "id": "NatGeo_World_Map",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "National Geographic World Map"
+            },
+            {
+                "id": "World_Terrain_Base",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Terrain Base"
+            },
+            {
+                "id": "World_Reference_Overlay",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Reference_Overlay/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Terrain Reference"
+            },
+            {
+                "id": "Ocean_Basemap",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/arcgis/rest/services/Ocean/World_Ocean_Base/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Ocean Base"
+            },
+            {
+                "id": "World_Ocean_Reference",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/arcgis/rest/services/Ocean/World_Ocean_Reference/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Ocean Reference"
+            },
+            {
+                "type": "OpenStreetMap",
+                "layerType": "OpenStreetMap",
+                "title": "OpenStreetMap",
+                "opacity": 1,
+                "visibility": true,
+                "id": "OpenStreetMap"
+            },
+            {
+                "id": "World_Hillshade",
+                "layerType": "ArcGISTiledMapServiceLayer",
+                "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+                "visibility": true,
+                "opacity": 1,
+                "title": "World Hillshade"
+            },
+            {
+                "id": "VectorTileLayer_World_Street_Map_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "World Street Map (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/7549fb39378a485ca0c9d18a2d968c15/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_World_Street_Map_Night_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "World Street Map (Night - Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/f3a55a52222341a7aafc793174351bb8/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_World_Topographic_Map_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "World Topographic Map (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/0f52cd2d17ea4773944a1d0e0fb99ea4/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_OpenStreetMap",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "OpenStreetMap",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/3e1a00aeae81496587988075fe529f71/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_OpenStreetMap_Vector_Basemap",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "OpenStreetMap Vector Basemap",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/0d28c37f80f648238e32efce097450f1/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_OpenStreetMap_Esri_Street_with_Relief_style",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "OpenStreetMap (Esri Street with Relief style)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/8f9cb35cec274e25b4c5d6add631f1f0/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_World_Navigation_Map_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "World Navigation Map (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/72be31d1fa6a42fc895d9a3c0fd8aeef/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_Hybrid_Reference_Layer_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "Hybrid Reference Layer (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/2a2e806e6e654ea78ecb705149ceae9f/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_Light_Gray_Canvas_Base",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "Light Gray Canvas Base",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/291da5eab3a0412593b66d384379f89f/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_Light_Gray_Canvas_Reference_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "Light Gray Canvas Reference (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/3ffec1551cd14606a286622c634b0bb4/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_Dark_Gray_Canvas_Base",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "Dark Gray Canvas Base",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/5e9b3685f4c24d8781073dd928ebda50/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            },
+            {
+                "id": "VectorTileLayer_Dark_Gray_Canvas_Reference_Local_Language",
+                "type": "VectorTileLayer",
+                "layerType": "VectorTileLayer",
+                "title": "Dark Gray Canvas Reference (Local Language)",
+                "styleUrl": "https://www.arcgis.com/sharing/rest/content/items/7465191cfa1f425fbe41e4d44450d559/resources/styles/root.json?f=pjson",
+                "visibility": true,
+                "opacity": 1
+            }
+        ],
+        "title": "All basemaps"
+    },
+    "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857
+    },
+    "version": "2.9",
+    "authoringApp": "ArcGIS Pro",
+    "authoringAppVersion": "12.4.0.19948",
+    "tables": []
+}

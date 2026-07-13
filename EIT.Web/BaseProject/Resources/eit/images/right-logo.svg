@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="750" viewBox="0 0 2000 750">
+<rect width="100%" height="100%" fill="none"/>
+<path d="M90 330 C300 300, 520 220, 750 85 L630 85 C470 180, 300 250, 90 300 Z" fill="#00ff00"/>
+<path d="M90 415 C320 455, 500 520, 700 630 L565 630 C420 550, 270 485, 90 475 Z" fill="#f2ea00"/>
+<path d="M230 85 C245 280,245 470,185 630 L248 630 C305 450,305 270,292 85 Z" fill="#d0d0d0"/>
+<path d="M338 85 C420 360,520 520,752 630 L652 630 C500 515,420 365,400 85 Z" fill="#f20d0d"/>
+<path d="M270 630 C360 440,500 300,670 200 L670 270 C520 370,410 480,336 630 Z" fill="#103df5"/>
+<text x="750" y="290" font-family="Arial,sans-serif" font-size="52" letter-spacing="14" fill="#707070">ПРОГРАМА</text>
+<text x="750" y="387" font-family="Arial,sans-serif" font-weight="700" font-size="84" fill="#707070">ТРАНСПОРТНА СВЪРЗАНОСТ</text>
+</svg>

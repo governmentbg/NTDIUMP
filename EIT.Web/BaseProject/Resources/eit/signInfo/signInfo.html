@@ -1,0 +1,48 @@
+<div class="system-info-panel">
+	<p><span class="info-highlight">Изисквания за работа с компонента за подписване</span></p>
+	<p>За подписване на електронни заявления с електронен класифициран подпис (КЕП) е необходимо да са налични следните предпоставки:</p>
+	<p><span class="info-highlight">•</span> Компютър с инсталирана операционна система и web браузър, поддържани от доставчиците на КЕП. 
+	Компонентът за подписване е съвместим с най-разпространените платформи: Windows (32bit и 64bit), Linux (32bit и 64bit) и macOS (64bit). 
+	Използването на компонента е достъпно под браузърите Edge, Google Chrome и Mozilla Firefox.</p>
+	<p><span class="info-highlight">•</span> Java, версия 8 или по-висока.</p>
+	 
+	<p><span class="info-highlight">*</span> Препоръчва се обновяване на браузърите и Java до последните версии, препоръчвани от производителите за съответните операционни системи.</p>
+	<p><span class="info-highlight">**</span> Работата с компонента за подписване от потребители с Linux и macOS операционни системи изисква използване на Oracle Java.</p>
+	
+	<p><span class="info-highlight">Работен процес</span></p>
+	<p>При избор на бутона за електронно подписване, системата се обръща към сървър и изтегля файл stampitls.jnlp. 
+	Този файл стартира локалния компонент за подписване чрез инсталирана Java среда с поддръжка на Java Web Start (напр. Oracle Java 8).</p>
+	<p>В зависимост от използвания браузър (напр. Google Chrome, Mozilla Firefox или Microsoft Edge), файлът stampitls.jnlp се 
+	изтегля в стандартната папка за изтегляния (Downloads).</p>
+	<p>За Firefox:</p>
+	
+	<div class="img-div"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/1.jpg"></div>
+	<p>Съвременните браузъри не стартират JNLP файлове автоматично. Необходимо е потребителят ръчно да отвори изтегления файл чрез двоен клик върху stampitls.jnlp, или да се избере „Open with“ и да се посочи инсталираната Java Web Start среда.</p>
+	<p> При първоначално стартиране може да се появи предупреждение за сигурност. Необходимо е потребителят да потвърди стартирането на приложението.</p>
+		
+	<div class="img-div"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/2.jpg"></div>
+	<p>Ако файлът не се стартира автоматично, проверете:</p>
+	<p><span class="info-highlight">•</span> дали е инсталирана поддържана Java среда;</p>
+	<p><span class="info-highlight">•</span> дали .jnlp файловете са асоциирани с Java Web Start/OpenWebStart;</p>
+	<p><span class="info-highlight">•</span> дали защитният софтуер не блокира изпълнението.</p>
+
+	<p><span class="info-highlight">•</span> дали защитният софтуер не блокира изпълнението.</p>
+	<p>При успешно стартиране на компонента за подписване се появява икона 
+	<span><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/icon.jpg"></span> 
+	в лентата със задачи (system notification area). Компонентът подава системни нотификации при стартиране и преминаване в статус на готовност.</p>
+	<p>След като компонентът е зареден успешно, услугата за електронно подписване е готова за работа и при всяка нова заявка 
+	за подписване на документ, системата стартира процеса по разчитане на данните в електронния подпис и извършване на фактическото подписване.</p>
+	<div class="img-div"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/3.png"></div>
+	<div class="img-div" style="padding-top: 16px;"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/4.png"></div>
+	
+	<p><span class="info-highlight">Специфики в конфигурацията на Java</span></p>
+	<p>Настройките на Java в Windows среда са достъпни от All programs->Java->Configure Java. 
+	Необходимо е да се уверите, че настройките по подразбиране не са променени. Това се извършва от таб General, бутон Settings:</p>
+	
+	<div class="img-div"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/5.png"></div>
+	<p>За коректна работа на компонента за подписване е необходимо да е поставена отметка в поле Keep temporary files on my computer.</p>
+	<div class="img-div"><img src="https://sipbg.gov.bg/EIT.Web/BaseProject/Resources/eit/signInfo/6.png"></div>
+	<p>Ако липсва отметка в това поле е необходимо да бъде избран бутон Restore Defaults и промените да бъдат потвърдени с бутон ОК.</p>
+	<p>Инсталация на Java, както и проверка за инсталираната версия се извършва от: </p>
+	<a href="https://www.java.com/en/download/" target="_blank">https://www.java.com/en/download/</a>
+ </div>

@@ -1,0 +1,556 @@
+@import "tailwindcss";
+@import "@esri/calcite-components/dist/calcite/calcite.css";
+@plugin "tailwindcss-animate";
+
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+
+  to {
+    height: 0;
+  }
+}
+
+@keyframes pulse-live {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(0.9);
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes icon-bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes icon-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slide-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* CSS Custom Properties for theming - OKLCH color space for better perceptual uniformity */
+:root {
+  --background: oklch(94.166% 0.00528 248.345);
+  --foreground: oklch(0.1290 0.0420 240.0000);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.1290 0.0420 240.0000);
+  --popover: oklch(0.9600 0.0100 240.0000);
+  --popover-foreground: oklch(0.5000 0.0666 240.0000);
+  --primary: oklch(0.5410 0.1777 240.0000);
+  --primary-foreground: oklch(0.9840 0.0030 240.0000);
+  --primary-dark: oklab(38.914% -0.03549 -0.10251);
+  --secondary: oklch(0.9200 0.0111 240.0000);
+  --secondary-foreground: oklch(0.5000 0.0666 240.0000);
+  --muted: oklch(0.9290 0.0130 240.0000);
+  --muted-foreground: oklch(0.5000 0.0222 240.0000);
+  --accent: oklch(0.9200 0.0111 240.0000);
+  --accent-foreground: oklch(0.5000 0.0666 240.0000);
+  --destructive: oklch(0.6370 0.2370 25.3310);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.7500 0.0400 240.0000);
+  --input: oklch(0.8690 0.0220 240.0000);
+  --ring: oklch(0.7000 0.0333 240.0000);
+  --chart-1: oklch(0.8800 0.1277 240.0000);
+  --chart-2: oklch(0.7400 0.1166 5.5710);
+  --chart-3: oklch(0.8200 0.1332 77.5710);
+  --chart-4: oklch(0.6800 0.1110 149.5710);
+  --chart-5: oklch(0.8600 0.1055 221.5710);
+  --sidebar: oklch(0.9600 0.0150 240.0000);
+  --sidebar-foreground: oklch(0.5000 0.0666 240.0000);
+  --sidebar-primary: oklch(0.8110 0.1110 240.0000);
+  --sidebar-primary-foreground: oklch(0.4000 0.0666 240.0000);
+  --sidebar-accent: oklch(0.9200 0.0111 240.0000);
+  --sidebar-accent-foreground: oklch(0.5000 0.0666 240.0000);
+  --map-button: oklch(79.575% 0.094 259.046);
+  --map-button-foreground: oklch(0.1000 0.0200 259.046);
+  --sidebar-border: oklch(0.5000 0.0500 240.0000);
+  --sidebar-ring: oklch(0.7000 0.0333 240.0000);
+  --header: oklch(45.701% 0.11755 246.188);
+  --header-foreground: oklch(0.9800 0.0050 240.0000);
+  --primary-content: oklch(45.701% 0.11755 246.188);
+  --primary-content-foreground: oklch(0.9800 0.0050 240.0000);
+  --footer: oklch(0.9800 0.0050 240.0000);
+  --footer-foreground: oklch(0.1290 0.0420 240.0000);
+  --code: oklch(0.9800 0.0050 240.0000);
+  --code-foreground: oklch(0.5000 0.0666 240.0000);
+  --code-highlight: oklch(0.9600 0.0100 240.0000);
+  --code-number: oklch(0.7000 0.0222 240.0000);
+  --code-selection: oklch(0.9600 0.0100 240.0000);
+  --code-border: oklch(0.9000 0.0080 240.0000);
+  --radius: 4px;
+  --spacing: 0.25rem;
+  --header-height: calc(var(--spacing) * 12 + 1px);
+
+  /* Semantic status colors for transit states and indicators */
+  --success: oklch(0.6500 0.1500 142.5);
+  /* Green - early arrivals, success states */
+  --success-foreground: oklch(0.9800 0.0030 142.5);
+  --warning: oklch(0.7500 0.1400 65.0);
+  /* Orange - imminent arrivals, warnings */
+  --warning-foreground: oklch(0.1000 0.0200 65.0);
+  --error: oklch(0.6000 0.2000 25.0);
+  /* Red - delays, errors */
+  --error-foreground: oklch(0.9800 0.0030 25.0);
+  --info: oklch(0.6000 0.1500 250.0);
+  /* Blue - informational states */
+  --info-foreground: oklch(0.9800 0.0030 250.0);
+}
+
+/* Global base styles - wrapped in @layer base so Tailwind utilities can override */
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    font-size: 106.25%; /* 17px base - increased from default 100% (16px) */
+    height: 100%;
+  }
+
+  html,
+  body {
+    max-width: 100vw;
+    font-family: var(--font-raleway), system-ui, sans-serif;
+  }
+
+  body {
+    min-height: 100%;
+    overflow-x: hidden;
+    @apply overscroll-none text-foreground bg-background;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    font-weight: 500; /* Medium weight - increased from default 400 */
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* Focus styles for accessibility */
+  *:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --border: oklch(0 0 0);
+    --ring: oklch(0 0 0);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+
+@theme inline {
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-display-family: Oswald, system-ui, sans-serif;
+  --font-display-weight: 300;
+  --font-body-family: var(--font-raleway), system-ui, sans-serif;
+  --font-body-weight: 500;
+  --font-mono: JetBrains Mono, monospace;
+  --radius: 4px;
+  --color-code-border: var(--code-border);
+  --color-code-selection: var(--code-selection);
+  --color-code-number: var(--code-number);
+  --color-code-highlight: var(--code-highlight);
+  --color-code-foreground: var(--code-foreground);
+  --color-code: var(--code);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-footer: var(--footer);
+  --color-header-foreground: var(--header-foreground);
+  --color-header: var(--header);
+  --color-primary-content: var(--primary-content);
+  --color-primary-content-foreground: var(--primary-content-foreground);
+  --color-map-button: var(--map-button);
+  --color-map-button-foreground: var(--map-button-foreground);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: 4px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+
+  /* Semantic status color mappings */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+}
+
+@utility font-display {
+  font-family: var(--font-display-family);
+  font-weight: var(--font-display-weight);
+}
+
+@utility font-body {
+  font-family: var(--font-body-family);
+  font-weight: var(--font-body-weight);
+}
+
+@utility animate-accordion-down {
+  animation: accordion-down 0.2s ease-out;
+}
+
+@utility animate-accordion-up {
+  animation: accordion-up 0.2s ease-out;
+}
+
+@utility animate-pulse-live {
+  animation: pulse-live 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@utility animate-card-in {
+  animation: card-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@utility animate-shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(to right,
+      transparent 0%,
+      oklch(var(--color-muted) / 0.5) 50%,
+      transparent 100%);
+  background-size: 1000px 100%;
+}
+
+@utility animate-icon-bounce {
+  animation: icon-bounce 0.6s ease-in-out;
+}
+
+@utility animate-icon-rotate {
+  animation: icon-rotate 0.6s ease-in-out;
+}
+
+@utility animate-slide-in-up {
+  animation: slide-in-up 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@utility animate-slide-in-left {
+  animation: slide-in-left 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes text-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(min(-20px, calc(-100% + 80px)));
+  }
+}
+
+/* Scrolling text on hover for truncated content */
+.truncate-scroll {
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  & > span {
+    display: inline-block;
+    white-space: nowrap;
+    padding-right: 4px;
+  }
+
+  &:hover > span {
+    animation: text-scroll 2s ease-out forwards;
+  }
+}
+
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.hero-gradient-bg {
+  background: transparent;
+}
+
+.delay-1500 {
+  animation-delay: 1.5s;
+}
+
+/* Fix ArcGIS attribution visibility issue on mobile when EntitySheet is open */
+@layer base {
+
+  /* Ensure ArcGIS attribution stays at bottom and below overlays */
+  .esri-attribution,
+  .esri-ui-corner {
+    z-index: 1 !important;
+  }
+
+  /* Keep attribution at bottom-right corner, ignoring map view padding changes */
+  #routeMapDiv .esri-ui-bottom-right {
+    inset: auto 15px 15px auto !important;
+  }
+
+  /* On mobile, hide attribution when bottom sheet is visible to prevent overlap */
+  @media (max-width: 767px) {
+
+    .esri-attribution,
+    .esri-ui-corner {
+      display: none !important;
+    }
+  }
+}
+
+/* Sidebar native scrollbar: thin, no arrows */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 2px;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+.sidebar-scroll::-webkit-scrollbar-button {
+  display: none;
+  height: 0;
+  width: 0;
+}
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--muted-foreground) / 0.3) transparent;
+}
+
+/* Prevent body scroll locking when dropdowns/popovers are open */
+body[data-scroll-locked] {
+  overflow: auto !important;
+  margin-right: 0 !important;
+}
+
+/* ArcGIS Map Zoom Controls Styling - matches /esrimap formatting */
+.esri-widget {
+  border-radius: 4px;
+  font-family: var(--font-raleway), system-ui, sans-serif;
+  /* Border-radius variables */
+  --calcite-corner-radius: 4px;
+  --calcite-corner-radius-sharp: 4px;
+  --calcite-corner-radius-sm: 4px;
+  --calcite-border-radius-base: 4px;
+  --calcite-button-corner-radius: 4px;
+  --calcite-internal-button-corner-radius: 4px;
+  /* Outline - transparent focus */
+  --calcite-color-focus: transparent;
+  --calcite-internal-color-focus: transparent;
+  --calcite-border-width-md: 0;
+  --calcite-offset-invert-focus: 0;
+  /* Shadow - none */
+  --calcite-action-bar-shadow: none;
+  box-shadow: none;
+}
+
+.esri-zoom {
+  background-color: #d3d3d3;
+  border-radius: 4px;
+  box-shadow: none;
+  outline: none;
+}
+
+/* Position zoom controls below LayerControls - only on /map page */
+#routeMapDiv .esri-zoom {
+  margin-top: 45px;
+  background-color: transparent;
+}
+
+.esri-widget--button,
+.esri-zoom .esri-widget--button {
+  --calcite-internal-button-background-color: #015B94;
+  background-color: #015B94;
+  color: #015B94;
+  --calcite-color-text-3: #ffffff;
+  border-radius: 4px;
+  outline: none;
+  box-shadow: none;
+}
+
+.esri-widget--button:focus,
+.esri-zoom .esri-widget--button:focus,
+.esri-widget--button:focus-visible,
+.esri-zoom .esri-widget--button:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.esri-widget--button:hover,
+.esri-zoom .esri-widget--button:hover {
+  --calcite-button-background-color: #FFCA28;
+  background-color: #FFCA28;
+  color: #FFCA28;
+}
+
+.esri-widget--button:active,
+.esri-zoom .esri-widget--button:active {
+  background-color: #FFCA28;
+  color: #FFCA28;
+}
+
+.esri-zoom .esri-widget--button:last-child {
+  border-top: 0;
+}
+
+/* Focus button styling - positioned below zoom controls */
+#focus-button-container {
+  margin-top: 2px;
+}
+
+#focus-button-container calcite-button {
+  --calcite-color-brand: #015B94;
+  --calcite-color-brand-hover: #FFCA28;
+  --calcite-color-brand-press: #FFCA28;
+  --calcite-button-background-color: #015B94;
+  --calcite-internal-button-background-color: #015B94;
+  background-color: #015B94 !important;
+}
+
+#focus-button-container calcite-button:hover {
+  --calcite-button-background-color: #FFCA28;
+  --calcite-internal-button-background-color: #FFCA28;
+  background-color: #FFCA28 !important;
+}
+
+@media (max-width: 767px) {
+  .esri-widget--button {
+    height: 48px;
+    width: 48px;
+  }
+
+  /* Position zoom controls below LayerControls on mobile - only on /map page */
+  #routeMapDiv .esri-zoom {
+    margin-top: 65px;
+  }
+}

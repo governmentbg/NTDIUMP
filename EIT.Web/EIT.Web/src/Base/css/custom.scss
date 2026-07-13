@@ -1,0 +1,52 @@
+
+.btn.btn-light {
+    border: 0;
+    box-shadow: 0 0 3px 1px #00000042;
+    background-color: #015B94;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+}
+
+.btn.btn-light img {
+    filter: invert(100%);
+}
+
+.buttons-layout {
+    padding: 5px;
+}
+
+.systemInfoDialog {
+    .MuiDialog-paper {
+        max-width: fit-content;
+        overflow: hidden;
+    }
+}
+
+.labelCreatePanel {
+    font-size: 15px;
+    transform: translate(14px, -9px) scale(0.95);
+    background: white;
+    padding-left: 5px ;
+    padding-right: 5px;
+}
+
+.textFieldCreatePanel .MuiInputBase-root {
+    padding: 5px;
+}
+.textFieldCreatePanel .MuiSelect-select {
+    padding-top: 11px ;
+    padding-bottom: 11px;
+}
+
+.acc-summary-eit .MuiAccordionSummary-content {
+    text-overflow: ellipsis !important;
+    overflow: hidden !important;
+    white-space: nowrap !important;
+}
+
+.MsoNormal {
+    padding-left: 7px;
+    padding-right: 5px;
+}
